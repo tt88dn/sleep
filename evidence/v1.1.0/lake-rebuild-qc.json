@@ -1,0 +1,164 @@
+{
+  "type": "private video-only editing master",
+  "file": "lake-film-60m-silent.mp4",
+  "bytes": 945605558,
+  "sha256": "1dcd090e83d8500dbd561f0b0b16a33083631d3064dbdc6adeceb13ce1bce40d",
+  "source": {
+    "title": "A NIght View of a River",
+    "creator": "Tom Fisk",
+    "page": "https://www.pexels.com/video/a-night-view-of-a-river-8192158/",
+    "download": "https://www.pexels.com/download/video/8192158/",
+    "basename": "p8192158.mp4",
+    "sha256": "a85f9c909e3b552a76826aa4e85339b6816adc9111da5916650534101b9e0c31",
+    "size": [
+      3840,
+      2160
+    ],
+    "source_fps": "30000/1001",
+    "source_seconds": 45.111667,
+    "license": "Pexels Content License \u00a75 (not CC0)",
+    "license_url": "https://www.pexels.com/terms-of-service/",
+    "scene": "Filmed reflective water bordered by trees at twilight; not moonlight, not an identified geographic location."
+  },
+  "time_interpolation_running_not_native_60": true,
+  "scope": "All packets; the three distinct complete compressed cycles; adjacent frames and cycle joins; sampled motion/detail fidelity. No complete real-time playback claimed.",
+  "stream": {
+    "width": 1920,
+    "height": 1080,
+    "sample_aspect_ratio": "1:1",
+    "avg_frame_rate": "60/1",
+    "duration": "3600.000000",
+    "time_base": "1/60000",
+    "nb_frames": "216000",
+    "codec_name": "h264",
+    "profile": "High",
+    "level": 42,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_primaries": "bt709",
+    "color_transfer": "bt709"
+  },
+  "packets": {
+    "video_packets": 216000,
+    "presentations": 216000,
+    "first_pts": 0,
+    "last_pts": 215999000,
+    "dts_step": 1000,
+    "first_dts": -2000,
+    "samples_per_cycle": 3600,
+    "closed_gops_max_spacing_frames": 3600,
+    "idrs": 60,
+    "cycles_total": 60,
+    "identical_interior_cycles": 58,
+    "intro_payload_sha256": "397702ce3b25670081b5f9d53745d7cb2b030b8a7af21e49b3c9a63e4fea9722",
+    "body_payload_sha256": "397702ce3b25670081b5f9d53745d7cb2b030b8a7af21e49b3c9a63e4fea9722",
+    "outro_payload_sha256": "0030b817d079df6c30afadc8f6541bbf86d4a1193356bf73da652ba143ac4cc0"
+  },
+  "analysis": {
+    "intro": {
+      "luma_sample_dimensions": [
+        384,
+        216
+      ],
+      "frames_decoded": 3600,
+      "mean_full_range_y_min": 25.950954365645607,
+      "mean_full_range_y_max": 26.293247531921192,
+      "mean_full_range_y_start": 26.025791952054796,
+      "mean_full_range_y_end": 25.964374874482075,
+      "mean_abs_adjacent_y_tv_max": 0.23472463348765432,
+      "mean_abs_adjacent_y_tv_p99": 0.16341652199074075,
+      "mean_abs_adjacent_y_tv_lowpass_max": 0.1536940586419753,
+      "mean_abs_adjacent_y_tv_lowpass_p99": 0.0931127025462963,
+      "mean_abs_adjacent_y_tv_median": 0.06318721064814815,
+      "spatial_peak_adjacent_y_tv": 15,
+      "large_change_fraction_max": 0.0,
+      "duplicate_adjacent_pairs_at_reduced_analysis_scale": 1,
+      "longest_flat_hold_outside_fades": 1
+    },
+    "body": {
+      "luma_sample_dimensions": [
+        384,
+        216
+      ],
+      "frames_decoded": 3600,
+      "mean_full_range_y_min": 25.950954365645607,
+      "mean_full_range_y_max": 26.293247531921192,
+      "mean_full_range_y_start": 26.025791952054796,
+      "mean_full_range_y_end": 25.964374874482075,
+      "mean_abs_adjacent_y_tv_max": 0.23472463348765432,
+      "mean_abs_adjacent_y_tv_p99": 0.16341652199074075,
+      "mean_abs_adjacent_y_tv_lowpass_max": 0.1536940586419753,
+      "mean_abs_adjacent_y_tv_lowpass_p99": 0.0931127025462963,
+      "mean_abs_adjacent_y_tv_median": 0.06318721064814815,
+      "spatial_peak_adjacent_y_tv": 15,
+      "large_change_fraction_max": 0.0,
+      "duplicate_adjacent_pairs_at_reduced_analysis_scale": 1,
+      "longest_flat_hold_outside_fades": 1
+    },
+    "outro": {
+      "luma_sample_dimensions": [
+        384,
+        216
+      ],
+      "frames_decoded": 3600,
+      "mean_full_range_y_min": 0.0,
+      "mean_full_range_y_max": 26.1672407460257,
+      "mean_full_range_y_start": 26.02882420091324,
+      "mean_full_range_y_end": 0.0,
+      "mean_abs_adjacent_y_tv_max": 0.19847125771604937,
+      "mean_abs_adjacent_y_tv_p99": 0.16913917824074073,
+      "mean_abs_adjacent_y_tv_lowpass_max": 0.13569396219135801,
+      "mean_abs_adjacent_y_tv_lowpass_p99": 0.0842163387345679,
+      "mean_abs_adjacent_y_tv_median": 0.09971788194444445,
+      "spatial_peak_adjacent_y_tv": 7,
+      "large_change_fraction_max": 0.0,
+      "duplicate_adjacent_pairs_at_reduced_analysis_scale": 0,
+      "longest_flat_hold_outside_fades": 0
+    }
+  },
+  "joins": {
+    "intro-to-body": {
+      "mean_abs_tv_y": 0.5796561535493827,
+      "peak_diff_tv_y": 6,
+      "jump_area_fraction": 0.0,
+      "changed_area_fraction": 0.47866030092592593,
+      "lowpass_mean_abs_tv_y": 0.3123673804012346
+    },
+    "body-to-body": {
+      "mean_abs_tv_y": 0.5796561535493827,
+      "peak_diff_tv_y": 6,
+      "jump_area_fraction": 0.0,
+      "changed_area_fraction": 0.47866030092592593,
+      "lowpass_mean_abs_tv_y": 0.3123673804012346
+    },
+    "body-to-outro": {
+      "mean_abs_tv_y": 0.5265600887345679,
+      "peak_diff_tv_y": 6,
+      "jump_area_fraction": 0.0,
+      "changed_area_fraction": 0.45107542438271603,
+      "lowpass_mean_abs_tv_y": 0.2908347800925926
+    }
+  },
+  "gates": {
+    "mean_full_range_y_max": 32.0,
+    "adjacent_lowpass_mae_tv_y_max": 0.43,
+    "adjacent_detail_mae_tv_y_max": 1.1,
+    "large_change_tv_y": 18,
+    "large_change_area_max": 0.009,
+    "non_fade_hold_frames_max": 3,
+    "p05_luma_ssim_min": 0.92
+  },
+  "encode_vs_lossless": {
+    "frames_compared": 1800,
+    "comparison_dimensions": [
+      960,
+      540
+    ],
+    "avg_luma_ssim": 0.9855079705555555,
+    "p05_luma_ssim": 0.98230065,
+    "min_luma_ssim": 0.977691
+  },
+  "failed_gates": [],
+  "passed": true
+}

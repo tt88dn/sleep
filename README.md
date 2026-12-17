@@ -1,6 +1,6 @@
 # Sleep Audio
 
-Two original hour-long videos to wind down with: **slow instrumental ambience** over a dark lake and **gentle rain without thunder** by a window. The images move slowly, with no titles or end cards in playback. There is no speech. The files are meant for listening preference, not for treating insomnia.
+The first release contains two original hour-long videos to wind down with: **slow instrumental ambience** over a dark lake and **gentle rain without thunder** by a window. The images move slowly, with no titles or end cards in playback. There is no speech. The files are meant for listening preference, not for treating insomnia.
 
 | Video | Sound and picture |
 | --- | --- |
@@ -8,6 +8,10 @@ Two original hour-long videos to wind down with: **slow instrumental ambience** 
 | Rain at the Window | Original simulated rain, no thunder or music, with a dim window scene |
 
 Look in [GitHub Releases](https://github.com/tt88dn/sleep/releases) for both MP4 masters and their checksums. Format: 1920×1080, 16:9, 60 fps, H.264, AAC-LC stereo at 48 kHz. Each video is 60 minutes, with a gentle fade in and a longer fade out.
+
+## Filmed editions
+
+[Rain on the Window and Water at Dusk](filmed/README.md) use camera footage instead of illustrations, with the same original hour-long soundscapes. Their 60 fps delivery is interpolated from footage shot at 23.976 and 29.970 fps. The footage is credited and separately licensed; it is not bundled as reusable stock. See [filmed video metadata](filmed/YOUTUBE.md) and the [release archive](https://github.com/tt88dn/sleep/releases).
 
 ## Research and listener discussions
 

@@ -1,0 +1,30 @@
+{
+  "rain": {
+    "title": "Raindrops Flowing on Glass",
+    "creator": "Phil Desforges",
+    "page": "https://www.pexels.com/video/raindrops-flowing-on-glass-15161525/",
+    "download": "https://www.pexels.com/download/video/15161525/",
+    "basename": "p15161525.mp4",
+    "sha256": "1b76c283400d48b65cabfe5ffffc87777ea9476a94e8b9443e522af781df7e0f",
+    "size": [3840,2160],
+    "source_fps": "24000/1001",
+    "source_seconds": 15.973333,
+    "license": "Pexels Content License §5 (not CC0)",
+    "license_url": "https://www.pexels.com/terms-of-service/",
+    "scene": "Filmed rain on glass at night with distant bokeh; no visible people, readable marks or logos."
+  },
+  "lake": {
+    "title": "A NIght View of a River",
+    "creator": "Tom Fisk",
+    "page": "https://www.pexels.com/video/a-night-view-of-a-river-8192158/",
+    "download": "https://www.pexels.com/download/video/8192158/",
+    "basename": "p8192158.mp4",
+    "sha256": "a85f9c909e3b552a76826aa4e85339b6816adc9111da5916650534101b9e0c31",
+    "size": [3840,2160],
+    "source_fps": "30000/1001",
+    "source_seconds": 45.111667,
+    "license": "Pexels Content License §5 (not CC0)",
+    "license_url": "https://www.pexels.com/terms-of-service/",
+    "scene": "Filmed reflective water bordered by trees at twilight; not moonlight, not an identified geographic location."
+  }
+}

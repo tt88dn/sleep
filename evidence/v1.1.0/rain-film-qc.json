@@ -1,0 +1,164 @@
+{
+  "type": "private video-only editing master",
+  "file": "rain-film-60m-silent.mp4",
+  "bytes": 1314946706,
+  "sha256": "0e4161471611ae46799cab67f1595da22fce68a3dfa6a55a690d31d980d19f03",
+  "source": {
+    "title": "Raindrops Flowing on Glass",
+    "creator": "Phil Desforges",
+    "page": "https://www.pexels.com/video/raindrops-flowing-on-glass-15161525/",
+    "download": "https://www.pexels.com/download/video/15161525/",
+    "basename": "p15161525.mp4",
+    "sha256": "1b76c283400d48b65cabfe5ffffc87777ea9476a94e8b9443e522af781df7e0f",
+    "size": [
+      3840,
+      2160
+    ],
+    "source_fps": "24000/1001",
+    "source_seconds": 15.973333,
+    "license": "Pexels Content License \u00a75 (not CC0)",
+    "license_url": "https://www.pexels.com/terms-of-service/",
+    "scene": "Filmed rain on glass at night with distant bokeh; no visible people, readable marks or logos."
+  },
+  "time_interpolation_running_not_native_60": true,
+  "scope": "All packets; the three distinct complete compressed cycles; adjacent frames and cycle joins; sampled motion/detail fidelity. No complete real-time playback claimed.",
+  "stream": {
+    "width": 1920,
+    "height": 1080,
+    "sample_aspect_ratio": "1:1",
+    "avg_frame_rate": "60/1",
+    "duration": "3600.000000",
+    "time_base": "1/60000",
+    "nb_frames": "216000",
+    "codec_name": "h264",
+    "profile": "High",
+    "level": 42,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_primaries": "bt709",
+    "color_transfer": "bt709"
+  },
+  "packets": {
+    "video_packets": 216000,
+    "presentations": 216000,
+    "first_pts": 0,
+    "last_pts": 215999000,
+    "dts_step": 1000,
+    "first_dts": -2000,
+    "samples_per_cycle": 1500,
+    "closed_gops_max_spacing_frames": 1500,
+    "idrs": 144,
+    "cycles_total": 144,
+    "identical_interior_cycles": 142,
+    "intro_payload_sha256": "fd481de0cfc326e2c79b7d47473be7be92d4b326d3e66ae8318f374754672241",
+    "body_payload_sha256": "fd481de0cfc326e2c79b7d47473be7be92d4b326d3e66ae8318f374754672241",
+    "outro_payload_sha256": "e8b4e0a2419dec5e4d334eff651881808fc22b00a761a62ec9e7e7a8fb8e964a"
+  },
+  "analysis": {
+    "intro": {
+      "luma_sample_dimensions": [
+        384,
+        216
+      ],
+      "frames_decoded": 1500,
+      "mean_full_range_y_min": 25.199742787343567,
+      "mean_full_range_y_max": 25.955039478691024,
+      "mean_full_range_y_start": 25.35777068271182,
+      "mean_full_range_y_end": 25.270481222518182,
+      "mean_abs_adjacent_y_tv_max": 0.46175733024691357,
+      "mean_abs_adjacent_y_tv_p99": 0.25872878086419754,
+      "mean_abs_adjacent_y_tv_lowpass_max": 0.3990162037037037,
+      "mean_abs_adjacent_y_tv_lowpass_p99": 0.15647400655864194,
+      "mean_abs_adjacent_y_tv_median": 0.10328655478395062,
+      "spatial_peak_adjacent_y_tv": 32,
+      "large_change_fraction_max": 0.00012056327160493826,
+      "duplicate_adjacent_pairs_at_reduced_analysis_scale": 0,
+      "longest_flat_hold_outside_fades": 0
+    },
+    "body": {
+      "luma_sample_dimensions": [
+        384,
+        216
+      ],
+      "frames_decoded": 1500,
+      "mean_full_range_y_min": 25.199742787343567,
+      "mean_full_range_y_max": 25.955039478691024,
+      "mean_full_range_y_start": 25.35777068271182,
+      "mean_full_range_y_end": 25.270481222518182,
+      "mean_abs_adjacent_y_tv_max": 0.46175733024691357,
+      "mean_abs_adjacent_y_tv_p99": 0.25872878086419754,
+      "mean_abs_adjacent_y_tv_lowpass_max": 0.3990162037037037,
+      "mean_abs_adjacent_y_tv_lowpass_p99": 0.15647400655864194,
+      "mean_abs_adjacent_y_tv_median": 0.10328655478395062,
+      "spatial_peak_adjacent_y_tv": 32,
+      "large_change_fraction_max": 0.00012056327160493826,
+      "duplicate_adjacent_pairs_at_reduced_analysis_scale": 0,
+      "longest_flat_hold_outside_fades": 0
+    },
+    "outro": {
+      "luma_sample_dimensions": [
+        384,
+        216
+      ],
+      "frames_decoded": 1500,
+      "mean_full_range_y_min": 2.8076378317170756e-05,
+      "mean_full_range_y_max": 25.94458102776721,
+      "mean_full_range_y_start": 25.35777068271182,
+      "mean_full_range_y_end": 2.8076378317170756e-05,
+      "mean_abs_adjacent_y_tv_max": 0.46459056712962965,
+      "mean_abs_adjacent_y_tv_p99": 0.2698755787037037,
+      "mean_abs_adjacent_y_tv_lowpass_max": 0.40151186342592593,
+      "mean_abs_adjacent_y_tv_lowpass_p99": 0.18074676890432095,
+      "mean_abs_adjacent_y_tv_median": 0.07690731095679013,
+      "spatial_peak_adjacent_y_tv": 31,
+      "large_change_fraction_max": 8.439429012345679e-05,
+      "duplicate_adjacent_pairs_at_reduced_analysis_scale": 0,
+      "longest_flat_hold_outside_fades": 0
+    }
+  },
+  "joins": {
+    "intro-to-body": {
+      "mean_abs_tv_y": 0.6864872685185185,
+      "peak_diff_tv_y": 25,
+      "jump_area_fraction": 0.0001326195987654321,
+      "changed_area_fraction": 0.49193431712962965,
+      "lowpass_mean_abs_tv_y": 0.3523099922839506
+    },
+    "body-to-body": {
+      "mean_abs_tv_y": 0.6864872685185185,
+      "peak_diff_tv_y": 25,
+      "jump_area_fraction": 0.0001326195987654321,
+      "changed_area_fraction": 0.49193431712962965,
+      "lowpass_mean_abs_tv_y": 0.3523099922839506
+    },
+    "body-to-outro": {
+      "mean_abs_tv_y": 0.6864872685185185,
+      "peak_diff_tv_y": 25,
+      "jump_area_fraction": 0.0001326195987654321,
+      "changed_area_fraction": 0.49193431712962965,
+      "lowpass_mean_abs_tv_y": 0.3523099922839506
+    }
+  },
+  "gates": {
+    "mean_full_range_y_max": 32.0,
+    "adjacent_lowpass_mae_tv_y_max": 0.43,
+    "adjacent_detail_mae_tv_y_max": 1.1,
+    "large_change_tv_y": 18,
+    "large_change_area_max": 0.009,
+    "non_fade_hold_frames_max": 3,
+    "p05_luma_ssim_min": 0.92
+  },
+  "encode_vs_lossless": {
+    "frames_compared": 750,
+    "comparison_dimensions": [
+      960,
+      540
+    ],
+    "avg_luma_ssim": 0.9886964986666665,
+    "p05_luma_ssim": 0.98306425,
+    "min_luma_ssim": 0.976323
+  },
+  "failed_gates": [],
+  "passed": true
+}

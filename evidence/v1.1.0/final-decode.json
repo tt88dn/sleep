@@ -1,0 +1,112 @@
+[
+  {
+    "audio": "AAC-LC stereo 48 kHz",
+    "audio_kbps": 258.3,
+    "bytes": 1434329615,
+    "decoded_samples_per_channel": 172800000,
+    "decoded_video_frames": 216000,
+    "file": "window-rain-filmed-60min.mp4",
+    "sample_peak_dbfs": -9.677,
+    "seconds": 3600,
+    "spots": {
+      "0": {
+        "frame_sha256_320x180_rgb": "044d7bbdeda6167f8219aaff68f43ce7c11b3a4b1f58ddca2d6d222bdf11c478",
+        "mean_rgb_level": 24.25,
+        "rms_dbfs_lr": [
+          -68.31,
+          -68.5
+        ]
+      },
+      "11": {
+        "frame_sha256_320x180_rgb": "dd7a82f624926a12fae5400912bda8b8dd94cd3b282ba4c691b40b651b213a57",
+        "mean_rgb_level": 26.83,
+        "rms_dbfs_lr": [
+          -25.74,
+          -25.95
+        ]
+      },
+      "1800": {
+        "frame_sha256_320x180_rgb": "044d7bbdeda6167f8219aaff68f43ce7c11b3a4b1f58ddca2d6d222bdf11c478",
+        "mean_rgb_level": 24.25,
+        "rms_dbfs_lr": [
+          -25.57,
+          -25.6
+        ]
+      },
+      "3570": {
+        "frame_sha256_320x180_rgb": "a91a9f2c15353d142b646c509bf6acafc821c067132eeeea418460b3f48cbd49",
+        "mean_rgb_level": 24.49,
+        "rms_dbfs_lr": [
+          -25.59,
+          -25.56
+        ]
+      },
+      "3599": {
+        "frame_sha256_320x180_rgb": "4ab741bde332249da97f8fd663e938c0eb6374024d2302b52e826f753de69f21",
+        "mean_rgb_level": 1.12,
+        "rms_dbfs_lr": [
+          -84.35,
+          -84.05
+        ]
+      }
+    },
+    "video": "H.264 1080p60 yuv420p BT.709",
+    "audio_stream_hash_inherited_exactly_from_illustrated_local_master": "846d259e69a2726cf6f22e1999de04cddd1ec83ed517ec7ddea0298339a6f2b6",
+    "video_stream_hash_matches_approved_silent_picture": "16344ea76028f12db7b8ac9f3ce149ebe3661b8f003ba0f464f1f8ecff2c081c"
+  },
+  {
+    "audio": "AAC-LC stereo 48 kHz",
+    "audio_kbps": 245.7,
+    "bytes": 802402058,
+    "decoded_samples_per_channel": 172800000,
+    "decoded_video_frames": 216000,
+    "file": "still-waters-filmed-60min.mp4",
+    "sample_peak_dbfs": -11.024,
+    "seconds": 3600,
+    "spots": {
+      "0": {
+        "frame_sha256_320x180_rgb": "453732fe105276af565958b87d6683532fd92d985da785cef29980e1b61a9f9e",
+        "mean_rgb_level": 24.83,
+        "rms_dbfs_lr": [
+          -67.3,
+          -66.67
+        ]
+      },
+      "11": {
+        "frame_sha256_320x180_rgb": "1e7e750f496291b046739d4241c27a14345b07c153058dfaa120641e734d010c",
+        "mean_rgb_level": 25.03,
+        "rms_dbfs_lr": [
+          -24.97,
+          -25.55
+        ]
+      },
+      "1800": {
+        "frame_sha256_320x180_rgb": "453732fe105276af565958b87d6683532fd92d985da785cef29980e1b61a9f9e",
+        "mean_rgb_level": 24.83,
+        "rms_dbfs_lr": [
+          -24.25,
+          -24.96
+        ]
+      },
+      "3570": {
+        "frame_sha256_320x180_rgb": "7f489d514ed759fa24147ca77c20a5ca37ad417cf3883a0d05d5a3e365dd36e7",
+        "mean_rgb_level": 25.1,
+        "rms_dbfs_lr": [
+          -24.51,
+          -24.67
+        ]
+      },
+      "3599": {
+        "frame_sha256_320x180_rgb": "15ac5ee8c6d2a0b880b17580bbe13dc68837dd7b52b4dd28d52d4e4e3a341eb6",
+        "mean_rgb_level": 1.32,
+        "rms_dbfs_lr": [
+          -84.28,
+          -84.01
+        ]
+      }
+    },
+    "video": "H.264 1080p60 yuv420p BT.709",
+    "audio_stream_hash_inherited_exactly_from_illustrated_local_master": "057577c1c0d3702c0041e8f7102661d54580e876358aea36c61c029e9d64d6ec",
+    "video_stream_hash_matches_approved_silent_picture": "0f8f1d080a54714d80e2358829efa3ac7ac24dfdd589a7b7ac2b48dcd0165210"
+  }
+]

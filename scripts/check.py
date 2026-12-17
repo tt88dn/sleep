@@ -1,10 +1,10 @@
 """Strict delivery check; no resampling, frame repair or content changes."""
+import argparse
 import hashlib
 import json
 from fractions import Fraction
 from pathlib import Path
 import subprocess as sp
-import sys
 import tempfile
 
 import numpy as np
@@ -19,10 +19,10 @@ def run(*args):
     return sp.check_output(args, stdin=sp.DEVNULL)
 
 
-def check(path, seconds=3600):
+def check(path, seconds=3600, max_mib=512):
     f = Path(path)
     size = f.stat().st_size
-    require(f.is_file() and not f.is_symlink() and 0 < size < 512 * 1024**2, "file type or size")
+    require(f.is_file() and not f.is_symlink() and 0 < size < max_mib * 1024**2, "file type or size")
     info = json.loads(run("ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", f))
     require("mp4" in info["format"]["format_name"].split(","), "container")
     v, a = info["streams"]
@@ -92,7 +92,9 @@ def check(path, seconds=3600):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        raise SystemExit("usage: python3 scripts/check.py FILE.mp4 [...]")
-    for file in sys.argv[1:]:
-        print(json.dumps(check(file), sort_keys=True), flush=True)
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--max-mib", type=int, choices=(512, 1900), default=512)
+    p.add_argument("files", nargs="+")
+    args = p.parse_args()
+    for file in args.files:
+        print(json.dumps(check(file, max_mib=args.max_mib), sort_keys=True), flush=True)

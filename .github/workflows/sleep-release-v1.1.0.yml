@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  render:
+  render-and-release:
     if: >-
       github.repository == 'tt88dn/sleep' &&
       github.repository_id == '1500306297' && !github.event.repository.fork &&
@@ -24,9 +24,9 @@ jobs:
       ((github.event_name == 'workflow_dispatch' && inputs.publish == true) ||
        (github.event_name == 'push' && github.event.head_commit.message == 'release: sleep-v1.1.0'))
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 60
     permissions:
-      contents: read
+      contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -41,31 +41,8 @@ jobs:
           python3 -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
       - name: Render and check both masters
         run: bash scripts/render-filmed.sh
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: sleep-filmed-masters-${{ github.run_attempt }}
-          path: |
-            dist/window-rain-filmed-60min.mp4
-            dist/still-waters-filmed-60min.mp4
-            dist/SHA256SUMS
-          if-no-files-found: error
-          retention-days: 1
-          compression-level: 0
-
-  publish:
-    needs: render
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: sleep-filmed-masters-${{ github.run_attempt }}
-          path: media
-          digest-mismatch: error
       - name: Reserve new tag, validate draft uploads and publish once
-        working-directory: media
+        working-directory: dist
         shell: bash
         env:
           GH_REPO: tt88dn/sleep

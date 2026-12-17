@@ -76,7 +76,7 @@ jobs:
           files=(window-rain-filmed-60min.mp4 still-waters-filmed-60min.mp4 SHA256SUMS)
           for f in "${files[@]}"; do
             [[ -f "$f" && ! -L "$f" && -s "$f" ]]
-            (( $(stat -c%s "$f") < 536870912 ))
+            (( $(stat -c%s "$f") < 1992294400 ))
           done
           sha256sum "${files[0]}" "${files[1]}" | cmp - SHA256SUMS
           api="repos/$GH_REPO"

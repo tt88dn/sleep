@@ -1,0 +1,67 @@
+{
+  "source": "music.flac",
+  "codec": "flac",
+  "channels": 2,
+  "sample_rate_hz": 48000,
+  "samples_per_channel": 172800000,
+  "seconds": 3600.0,
+  "integrated_lufs": -23.0,
+  "lra_lu": 1.8,
+  "true_peak_dbtp": -11.0,
+  "sample_peak_dbfs": -11.0233,
+  "max_sample_step_dbfs": -34.2242,
+  "correlation_lr": 0.9411,
+  "left_minus_right_db": -0.0463,
+  "max_absolute_dc": 0.0,
+  "identical_aligned_seconds": 0,
+  "first_100ms_rms_dbfs": -108.1472,
+  "last_100ms_rms_dbfs": -123.2074,
+  "body_excludes_leading_and_trailing_seconds": [
+    12,
+    30
+  ],
+  "body_100ms_rms_dbfs": {
+    "min": -27.467,
+    "p05": -26.0343,
+    "median": -24.8248,
+    "p95": -23.576,
+    "max": -21.405,
+    "max_step": 2.7623
+  },
+  "body_1s_rms_dbfs": {
+    "min": -26.9826,
+    "p05": -25.7863,
+    "median": -24.7968,
+    "p95": -23.7497,
+    "max": -22.2518,
+    "max_step": 2.7019
+  },
+  "one_second_rms_dbfs_at_s": {
+    "0": -66.9629,
+    "3": -39.9476,
+    "6": -30.2246,
+    "12": -22.8603,
+    "20": -24.4742,
+    "1800": -24.5898,
+    "3569": -24.3219,
+    "3585": -30.3248,
+    "3597": -61.0157,
+    "3599": -84.1317
+  },
+  "checks": {
+    "length": true,
+    "integrated_minus24_to_minus22_lufs": true,
+    "true_peak_below_minus5_dbtp": true,
+    "no_identical_aligned_seconds": true,
+    "quiet_first_and_last_100ms": true,
+    "no_dead_100ms_in_body": true,
+    "no_100ms_step_over_6db_in_body": true,
+    "no_1s_step_over_3db_in_body": true,
+    "body_1s_p95_minus_p05_at_most_4db": true,
+    "channel_difference_below_1db": true,
+    "neither_dual_mono_nor_antiphase": true,
+    "dc_below_0.001": true,
+    "sample_step_below_minus12_dbfs": true
+  },
+  "passed": true
+}

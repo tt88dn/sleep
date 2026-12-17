@@ -1,0 +1,7 @@
+/dist/
+/audio/*.flac
+/audio/*.wav
+/audio/tests/
+/visual/work/
+__pycache__/
+*.pyc

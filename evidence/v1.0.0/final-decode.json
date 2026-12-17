@@ -1,0 +1,108 @@
+[
+  {
+    "audio": "AAC-LC stereo 48 kHz",
+    "audio_kbps": 258.3,
+    "bytes": 138341174,
+    "decoded_samples_per_channel": 172800000,
+    "decoded_video_frames": 216000,
+    "file": "rain-window-60min.mp4",
+    "sample_peak_dbfs": -9.677,
+    "seconds": 3600,
+    "spots": {
+      "0": {
+        "frame_sha256_320x180_rgb": "e430760aacc4e2dde5e9ec6c058be10d92c8b6e18815943f3c635904581e02a3",
+        "mean_rgb_level": 19.72,
+        "rms_dbfs_lr": [
+          -68.31,
+          -68.5
+        ]
+      },
+      "11": {
+        "frame_sha256_320x180_rgb": "f5b4ff1b88eca065614dd5063c3121df105e87da88c5c427d3bce560f03269c6",
+        "mean_rgb_level": 19.72,
+        "rms_dbfs_lr": [
+          -25.74,
+          -25.95
+        ]
+      },
+      "1800": {
+        "frame_sha256_320x180_rgb": "e430760aacc4e2dde5e9ec6c058be10d92c8b6e18815943f3c635904581e02a3",
+        "mean_rgb_level": 19.72,
+        "rms_dbfs_lr": [
+          -25.57,
+          -25.6
+        ]
+      },
+      "3570": {
+        "frame_sha256_320x180_rgb": "0521da983fe71a9a5f21a6aa56dfbbb7f674dc57e9c76ba653a943bb8cd168fd",
+        "mean_rgb_level": 19.72,
+        "rms_dbfs_lr": [
+          -25.59,
+          -25.56
+        ]
+      },
+      "3599": {
+        "frame_sha256_320x180_rgb": "421b7f2e0bc71f8dc4fe0f2e5926525ef4b623367d55dfb37f4745503daddc2d",
+        "mean_rgb_level": 19.72,
+        "rms_dbfs_lr": [
+          -84.35,
+          -84.05
+        ]
+      }
+    },
+    "video": "H.264 1080p60 yuv420p BT.709"
+  },
+  {
+    "audio": "AAC-LC stereo 48 kHz",
+    "audio_kbps": 245.7,
+    "bytes": 135807804,
+    "decoded_samples_per_channel": 172800000,
+    "decoded_video_frames": 216000,
+    "file": "moonlit-ambient-60min.mp4",
+    "sample_peak_dbfs": -11.024,
+    "seconds": 3600,
+    "spots": {
+      "0": {
+        "frame_sha256_320x180_rgb": "1491a9ee670418fd94c4d6f23a5048e482aa7cb68804b287214a3e074808bc09",
+        "mean_rgb_level": 13.05,
+        "rms_dbfs_lr": [
+          -67.3,
+          -66.67
+        ]
+      },
+      "11": {
+        "frame_sha256_320x180_rgb": "91033420ef8c7133e5a9c77b6cae2a6d6d4ae93f7237ac953bc9f4b58aaf20c3",
+        "mean_rgb_level": 13.05,
+        "rms_dbfs_lr": [
+          -24.97,
+          -25.55
+        ]
+      },
+      "1800": {
+        "frame_sha256_320x180_rgb": "1491a9ee670418fd94c4d6f23a5048e482aa7cb68804b287214a3e074808bc09",
+        "mean_rgb_level": 13.05,
+        "rms_dbfs_lr": [
+          -24.25,
+          -24.96
+        ]
+      },
+      "3570": {
+        "frame_sha256_320x180_rgb": "8593a4e716e5675c99b67881c2599f160535ab5273b0866544fb5de6c0c3f479",
+        "mean_rgb_level": 13.05,
+        "rms_dbfs_lr": [
+          -24.51,
+          -24.67
+        ]
+      },
+      "3599": {
+        "frame_sha256_320x180_rgb": "da4cb1b342a9be0566fd276e25822778c07712ebb89bccc33942be038fc68e7a",
+        "mean_rgb_level": 13.05,
+        "rms_dbfs_lr": [
+          -84.28,
+          -84.01
+        ]
+      }
+    },
+    "video": "H.264 1080p60 yuv420p BT.709"
+  }
+]

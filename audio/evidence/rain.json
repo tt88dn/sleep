@@ -1,0 +1,67 @@
+{
+  "source": "rain.flac",
+  "codec": "flac",
+  "channels": 2,
+  "sample_rate_hz": 48000,
+  "samples_per_channel": 172800000,
+  "seconds": 3600.0,
+  "integrated_lufs": -23.0,
+  "lra_lu": 1.1,
+  "true_peak_dbtp": -9.5,
+  "sample_peak_dbfs": -9.51,
+  "max_sample_step_dbfs": -23.0199,
+  "correlation_lr": 0.5447,
+  "left_minus_right_db": 0.0404,
+  "max_absolute_dc": 0.0,
+  "identical_aligned_seconds": 0,
+  "first_100ms_rms_dbfs": -108.716,
+  "last_100ms_rms_dbfs": -124.7695,
+  "body_excludes_leading_and_trailing_seconds": [
+    12,
+    30
+  ],
+  "body_100ms_rms_dbfs": {
+    "min": -27.8238,
+    "p05": -26.8346,
+    "median": -25.988,
+    "p95": -25.1017,
+    "max": -24.1242,
+    "max_step": 2.7787
+  },
+  "body_1s_rms_dbfs": {
+    "min": -27.009,
+    "p05": -26.602,
+    "median": -25.9814,
+    "p95": -25.3171,
+    "max": -24.7101,
+    "max_step": 0.5486
+  },
+  "one_second_rms_dbfs_at_s": {
+    "0": -68.348,
+    "3": -39.9871,
+    "6": -30.7095,
+    "12": -25.967,
+    "20": -25.9077,
+    "1800": -25.5107,
+    "3569": -25.5723,
+    "3585": -31.8049,
+    "3597": -60.6708,
+    "3599": -84.1565
+  },
+  "checks": {
+    "length": true,
+    "integrated_minus24_to_minus22_lufs": true,
+    "true_peak_below_minus5_dbtp": true,
+    "no_identical_aligned_seconds": true,
+    "quiet_first_and_last_100ms": true,
+    "no_dead_100ms_in_body": true,
+    "no_100ms_step_over_6db_in_body": true,
+    "no_1s_step_over_3db_in_body": true,
+    "body_1s_p95_minus_p05_at_most_4db": true,
+    "channel_difference_below_1db": true,
+    "neither_dual_mono_nor_antiphase": true,
+    "dc_below_0.001": true,
+    "sample_step_below_minus12_dbfs": true
+  },
+  "passed": true
+}

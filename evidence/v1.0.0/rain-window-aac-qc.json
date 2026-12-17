@@ -1,0 +1,67 @@
+{
+  "source": "rain-window-60min.mp4",
+  "codec": "aac",
+  "channels": 2,
+  "sample_rate_hz": 48000,
+  "samples_per_channel": 172800000,
+  "seconds": 3600.0,
+  "integrated_lufs": -23.1,
+  "lra_lu": 1.1,
+  "true_peak_dbtp": -9.6,
+  "sample_peak_dbfs": -9.6767,
+  "max_sample_step_dbfs": -23.5595,
+  "correlation_lr": 0.5471,
+  "left_minus_right_db": 0.0392,
+  "max_absolute_dc": 0.0,
+  "identical_aligned_seconds": 0,
+  "first_100ms_rms_dbfs": -108.7796,
+  "last_100ms_rms_dbfs": -124.9484,
+  "body_excludes_leading_and_trailing_seconds": [
+    12,
+    30
+  ],
+  "body_100ms_rms_dbfs": {
+    "min": -27.8914,
+    "p05": -26.9105,
+    "median": -26.062,
+    "p95": -25.1739,
+    "max": -24.186,
+    "max_step": 2.8169
+  },
+  "body_1s_rms_dbfs": {
+    "min": -27.0784,
+    "p05": -26.6732,
+    "median": -26.0581,
+    "p95": -25.3887,
+    "max": -24.7825,
+    "max_step": 0.554
+  },
+  "one_second_rms_dbfs_at_s": {
+    "0": -68.4061,
+    "3": -40.0374,
+    "6": -30.7687,
+    "12": -26.0277,
+    "20": -25.9683,
+    "1800": -25.5847,
+    "3569": -25.6522,
+    "3585": -31.8827,
+    "3597": -60.7266,
+    "3599": -84.1965
+  },
+  "checks": {
+    "length": true,
+    "integrated_minus24_to_minus22_lufs": true,
+    "true_peak_below_minus5_dbtp": true,
+    "no_identical_aligned_seconds": true,
+    "quiet_first_and_last_100ms": true,
+    "no_dead_100ms_in_body": true,
+    "no_100ms_step_over_6db_in_body": true,
+    "no_1s_step_over_3db_in_body": true,
+    "body_1s_p95_minus_p05_at_most_4db": true,
+    "channel_difference_below_1db": true,
+    "neither_dual_mono_nor_antiphase": true,
+    "dc_below_0.001": true,
+    "sample_step_below_minus12_dbfs": true
+  },
+  "passed": true
+}

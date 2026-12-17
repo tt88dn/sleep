@@ -1,0 +1,49 @@
+{
+  "fixture_seconds": 120,
+  "results": [
+    {
+      "file": "rain.flac",
+      "expected_failure": null,
+      "actual_failures": []
+    },
+    {
+      "file": "rain.m4a",
+      "expected_failure": null,
+      "actual_failures": []
+    },
+    {
+      "file": "dropout.flac",
+      "expected_failure": "no_dead_100ms_in_body",
+      "actual_failures": [
+        "no_dead_100ms_in_body",
+        "no_100ms_step_over_6db_in_body",
+        "no_1s_step_over_3db_in_body"
+      ]
+    },
+    {
+      "file": "excess-gain.flac",
+      "expected_failure": "integrated_minus24_to_minus22_lufs",
+      "actual_failures": [
+        "integrated_minus24_to_minus22_lufs",
+        "true_peak_below_minus5_dbtp"
+      ]
+    },
+    {
+      "file": "duplicate-second.flac",
+      "expected_failure": "no_identical_aligned_seconds",
+      "actual_failures": [
+        "no_identical_aligned_seconds"
+      ]
+    },
+    {
+      "file": "music.flac",
+      "expected_failure": null,
+      "actual_failures": []
+    },
+    {
+      "file": "music.m4a",
+      "expected_failure": null,
+      "actual_failures": []
+    }
+  ]
+}

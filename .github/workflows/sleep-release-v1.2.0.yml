@@ -1,0 +1,125 @@
+name: Publish Sleep v1.2.0 (tent rain)
+'on':
+  push:
+    branches: [main]
+
+permissions: {}
+concurrency:
+  group: sleep-tent-release-v1-2-0
+  cancel-in-progress: false
+
+jobs:
+  render-and-release:
+    if: >-
+      github.event_name == 'push' &&
+      github.repository == 'tt88dn/sleep' &&
+      github.repository_id == '1500306297' &&
+      !github.event.repository.fork && github.ref == 'refs/heads/main' &&
+      github.event.head_commit.message == 'release: sleep-v1.2.0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - name: Recheck immutable release event
+        shell: bash
+        run: |
+          set -euo pipefail
+          jq -e --arg sha "$GITHUB_SHA" '
+            .repository.full_name == "tt88dn/sleep" and
+            .repository.id == 1500306297 and .repository.fork == false and
+            .ref == "refs/heads/main" and .deleted == false and
+            .after == $sha and .head_commit.id == $sha and
+            .head_commit.message == "release: sleep-v1.2.0"
+          ' "$GITHUB_EVENT_PATH" >/dev/null
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Verify source checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ $(git rev-parse HEAD) == "$GITHUB_SHA" ]]
+          git merge-base --is-ancestor f2f7378ed46cc2e0d23078ff5219b089efe8c347 HEAD
+          [[ -z $(git tag --list v1.2.0) ]]
+          [[ -s tent/CREDITS.md && ! -L tent/CREDITS.md ]]
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.16'
+      - name: Install and verify media tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python3 -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+          for tool in curl jq gh ffmpeg ffprobe; do command -v "$tool"; done
+          ffmpeg -version
+          filters=$(ffmpeg -hide_banner -filters)
+          encoders=$(ffmpeg -hide_banner -encoders)
+          for filter in ebur128 loudnorm zscale; do
+            grep -Eq "^[[:space:]]*[^[:space:]]+[[:space:]]+$filter[[:space:]]+" <<< "$filters"
+          done
+          for encoder in libx264 aac flac; do
+            grep -Eq "^[[:space:]]*[^[:space:]]+[[:space:]]+$encoder[[:space:]]+" <<< "$encoders"
+          done
+      - name: Render the licensed edit and original stereo sound
+        shell: bash
+        run: env -u GH_TOKEN -u GITHUB_TOKEN bash scripts/render-tent.sh
+      - name: Re-decode the entire final master and checksum it
+        shell: bash
+        run: |
+          set -euo pipefail
+          asset=tent-rain-filmed-60min.mp4
+          [[ -f "dist/$asset" && ! -L "dist/$asset" && -s "dist/$asset" ]]
+          (( $(stat -c%s "dist/$asset") < 1992294400 ))
+          [[ ! -e dist/SHA256SUMS && ! -L dist/SHA256SUMS ]]
+          python3 -B scripts/check.py --max-mib 1900 "dist/$asset"
+          ( cd dist && sha256sum "$asset" > SHA256SUMS )
+      - name: Reserve new tag, validate both draft digests and publish once
+        working-directory: dist
+        shell: bash
+        env:
+          GH_REPO: tt88dn/sleep
+          GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: '1'
+        run: |
+          set -euo pipefail
+          tag=v1.2.0
+          files=(tent-rain-filmed-60min.mp4 SHA256SUMS)
+          for f in "${files[@]}"; do
+            [[ -f "$f" && ! -L "$f" && -s "$f" ]]
+            (( $(stat -c%s "$f") < 1992294400 ))
+          done
+          sha256sum "${files[0]}" | cmp - SHA256SUMS
+          api="repos/$GH_REPO"
+          [[ $(gh api "$api/git/ref/heads/main" --jq .object.sha) == "$GITHUB_SHA" ]]
+          tags=$(gh api --paginate "$api/releases?per_page=100" --jq '.[].tag_name')
+          if grep -Fqx "$tag" <<< "$tags"; then echo "Release exists" >&2; exit 1; fi
+          # POST reserves only a new ref. Never move or delete a tag.
+          gh api --method POST "$api/git/refs" -f ref="refs/tags/$tag" -f sha="$GITHUB_SHA" --silent
+          notes=$(cat <<NOTES
+          A one-hour tent-rain soundscape with licensed, camera-recorded picture, edited for calm viewing, and an original stereo soundtrack.
+          
+          [Footage credit and license](https://github.com/tt88dn/sleep/blob/$GITHUB_SHA/tent/CREDITS.md). Publishing rebuild scripts does not grant rights in the stock footage. This is a 1080p60 delivery, not a claim about the camera's original capture frame rate.
+          
+          Check the download with \`sha256sum -c SHA256SUMS\`.
+          NOTES
+          )
+          gh release create "$tag" --verify-tag --draft --target "$GITHUB_SHA" \
+            --title "Sleep $tag: Tent Rain" --notes "$notes" "${files[@]}"
+          draft=$(gh api --paginate "$api/releases?per_page=100" | jq -cse --arg t "$tag" '
+            add | map(select(.tag_name == $t and .draft == true)) |
+            select(length == 1) | .[0] | select(.assets | length == 2)')
+          for f in "${files[@]}"; do
+            hash=$(sha256sum "$f" | cut -d' ' -f1)
+            size=$(stat -c%s "$f")
+            jq -e --arg n "$f" --arg h "sha256:$hash" --argjson s "$size" \
+              'any(.assets[]; .state == "uploaded" and .name == $n and .digest == $h and .size == $s)' \
+              <<< "$draft" >/dev/null
+          done
+          id=$(jq -er '.id | numbers' <<< "$draft")
+          [[ $(gh api "$api/git/ref/heads/main" --jq .object.sha) == "$GITHUB_SHA" ]]
+          [[ $(gh api "$api/git/ref/tags/$tag" --jq .object.sha) == "$GITHUB_SHA" ]]
+          gh api --method PATCH "$api/releases/$id" -F draft=false --jq .html_url

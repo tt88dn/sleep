@@ -8,3 +8,9 @@ __pycache__/
 /filmed/source/
 /filmed/out/
 /filmed/review/
+
+/tent/visual/source/
+/tent/visual/out/
+/tent/visual/review/
+/tent/audio/*.flac
+/tent/audio/*.wav

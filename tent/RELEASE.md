@@ -1,0 +1,12 @@
+# Tent rain v1.2.0: release checklist
+
+The sole public binary is `tent-rain-filmed-60min.mp4`. Include `SHA256SUMS`. No previews, original stock, isolated picture stems, isolated sound stems, or grading intermediates are distributed in this release.
+
+1. Install the FFmpeg build and Python packages declared by the workflow. Copy the selected, verified sources and scripts without media. Keep the footage credit in `tent/CREDITS.md`.
+2. For a local rebuild, run `bash scripts/render-tent.sh` from the repository root. Optionally set `SLEEP_TENT_STOCK` to the path to the private, hash-pinned Pexels original (verify the download is the exact variant; the visual build checks its hash again).
+3. Run `python3 -B scripts/check.py --max-mib 1900 dist/tent-rain-filmed-60min.mp4` on the complete exported file. Expect 216,000 decoded frames, 172,800,000 decoded audio samples per channel, 3,600 seconds, 1920×1080 at 60 fps with H.264 BT.709, and AAC-LC at 48 kHz stereo. Run the detailed picture and sound gates before release. Visually review motion around actual repeat joins, brightness at the start and tail, and audio playback around the same joins. Don't label automated spot checks as a whole-hour viewing.
+4. The workflow is enabled only by an exact main push message `release: sleep-v1.2.0` in the canonical repository. Save any extra edits before the flagged commit. It publishes only after re-decoding the mux, checking the exact approved SHA of main, and verifying the uploaded draft's two asset digests and sizes. A failed run never moves tags or removes a draft. If it fails after reserving the tag, inspect before doing anything else; a rerun does not replace a reserved tag.
+
+A 20-second, private preview is an excerpt, not the 60-minute master. Use the matching 20 seconds of picture and original audio. If a preview fades differently from the main, say so. Check FHD60 and keep the preview smaller than 20 MiB before sharing privately.
+
+If the chosen [Pexels source](https://www.pexels.com/video/a-view-of-rain-from-the-tent-8961668/) cannot be downloaded byte-for-byte on the runner, do not substitute a rendition, mirror, or stock file from an unverified source. A repository writer can attach the already-verified combined MP4 and checksums to a draft [GitHub Release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) for an unused tag, review both assets, then publish. Otherwise, share privately and state that the public Release remains blocked.

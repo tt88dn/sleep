@@ -1,0 +1,39 @@
+{
+  "fixture_seconds": 120,
+  "results": [
+    {
+      "case": "short.flac",
+      "expected_failure": null,
+      "actual_failures": []
+    },
+    {
+      "case": "short.m4a",
+      "expected_failure": null,
+      "actual_failures": []
+    },
+    {
+      "case": "dropout.flac",
+      "expected_failure": "no_dead_100ms_in_body",
+      "actual_failures": [
+        "no_dead_100ms_in_body",
+        "no_100ms_step_over_6db_in_body",
+        "no_1s_step_over_3db_in_body"
+      ]
+    },
+    {
+      "case": "loud.flac",
+      "expected_failure": "integrated_minus24_to_minus22_lufs",
+      "actual_failures": [
+        "integrated_minus24_to_minus22_lufs",
+        "true_peak_below_minus5_dbtp"
+      ]
+    },
+    {
+      "case": "repeat.flac",
+      "expected_failure": "no_identical_aligned_seconds",
+      "actual_failures": [
+        "no_identical_aligned_seconds"
+      ]
+    }
+  ]
+}

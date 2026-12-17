@@ -1,0 +1,156 @@
+{
+  "source": {
+    "title": "A View of Rain From the Tent",
+    "author": "Yaroslav Shuraev",
+    "page": "https://www.pexels.com/video/a-view-of-rain-from-the-tent-8961668/",
+    "download": "https://www.pexels.com/download/video/8961668/",
+    "filename": "p8961668.mp4",
+    "bytes": 72749205,
+    "sha256": "afcd13dbc02c1c08911e8a8a992edf477eae09791596e1e17a0066fc2943174f",
+    "original_dimensions": [
+      4096,
+      2160
+    ],
+    "native_capture_fps": "24/1",
+    "original_duration": 27.416667,
+    "original_frames": 658,
+    "license": "Pexels Content License, Section 5 (not CC0)",
+    "license_url": "https://www.pexels.com/terms-of-service/",
+    "depiction": "Observed rain falling from the edge of a real tent canopy, toward a misty mountain valley; daylight footage graded for quiet evening viewing. No claim of night capture."
+  },
+  "source_sha256": "afcd13dbc02c1c08911e8a8a992edf477eae09791596e1e17a0066fc2943174f",
+  "scope": "Actual video only before audio mux. Every presentation timestamp and repeated compressed payload checked; a full independent cycle and actual joins decoded. No full-hour human playback claimed.",
+  "not_native_60": true,
+  "master_sha256": "1cf664f9f4b930bb8d9ef2d0017bcb3591d644088e091050376c4f40bdc71dcd",
+  "bytes": 132539128,
+  "codec": "h264",
+  "profile": "High",
+  "pix_fmt": "yuv420p",
+  "primaries": "bt709",
+  "transfer": "bt709",
+  "matrix": "bt709",
+  "range": "tv",
+  "width": 1920,
+  "height": 1080,
+  "fps": "60/1",
+  "duration_s": 3600,
+  "limits": {
+    "mean_display_luma_max": 33.0,
+    "adjacent_lowpass_mae_tv_y_max": 0.43,
+    "adjacent_detail_mae_tv_y_max": 1.1,
+    "large_change_area_fraction_max": 0.009,
+    "large_change_tv_code_threshold": 18,
+    "hold_frames_max": 3,
+    "body_luma_ssim_p05_min": 0.92,
+    "distant_anchor_shift_p95_384px_max": 2.1,
+    "minimum_distant_anchors_per_view": 4,
+    "minimum_roof_fraction_at_top": 0.85,
+    "minimum_roof_fraction_in_top_12_percent": 0.66
+  },
+  "timeline": {
+    "packets": 216000,
+    "presentations": 216000,
+    "pts_tick_step": 1000,
+    "first_pts": 0,
+    "last_pts": 215999000,
+    "samples_per_period": 1440,
+    "identical_steady_periods": 150,
+    "repeat_payload_sha256": "5c562bf3b1907c6b6a4107e19df3a04bcaf4a7ef191afa4c03566ad2ae8bdb0d",
+    "keyframes": 150
+  },
+  "picture": {
+    "opening": {
+      "frames_decoded": 60,
+      "max_mean_display_y": 30.53794671169457,
+      "min_mean_display_y": 30.418425569190763,
+      "detail_delta_max": 0.016396604938271605,
+      "detail_delta_p99": 0.01582320601851852,
+      "detail_delta_median": 0.004352334104938272,
+      "lowpass_delta_max": 0.01625192901234568,
+      "large_change_fraction_max": 0.0,
+      "max_hold_outside_fade": 0,
+      "identical_adjacent_pairs_at_384px": 0
+    },
+    "body": {
+      "frames_decoded": 1440,
+      "max_mean_display_y": 31.662251243288093,
+      "min_mean_display_y": 30.418425569190763,
+      "detail_delta_max": 0.10809702932098765,
+      "detail_delta_p99": 0.019903549382716018,
+      "detail_delta_median": 0.007113233024691358,
+      "lowpass_delta_max": 0.1076388888888889,
+      "large_change_fraction_max": 0.0,
+      "max_hold_outside_fade": 0,
+      "identical_adjacent_pairs_at_384px": 0
+    },
+    "ending": {
+      "frames_decoded": 60,
+      "max_mean_display_y": 30.562050282481398,
+      "min_mean_display_y": 30.434415066643414,
+      "detail_delta_max": 0.017156153549382717,
+      "detail_delta_p99": 0.016988329475308643,
+      "detail_delta_median": 0.005208333333333333,
+      "lowpass_delta_max": 0.016963252314814815,
+      "large_change_fraction_max": 0.0,
+      "max_hold_outside_fade": 0,
+      "identical_adjacent_pairs_at_384px": 0
+    }
+  },
+  "joins": {
+    "opening-to-body": {
+      "detail_delta": 0.09981433256172839,
+      "lowpass_delta": 0.06984230324074074,
+      "large_jump_area": 0.0
+    },
+    "body-to-body": {
+      "detail_delta": 0.09981433256172839,
+      "lowpass_delta": 0.06984230324074074,
+      "large_jump_area": 0.0
+    },
+    "before-last-repeat": {
+      "detail_delta": 0.09981433256172839,
+      "lowpass_delta": 0.06984230324074074,
+      "large_jump_area": 0.0
+    }
+  },
+  "registration_and_visibility": {
+    "sampled_body_views": 96,
+    "candidate_anchors": 16,
+    "inlier_anchors_min": 13,
+    "median_anchor_shift_384px": 0.0,
+    "p95_anchor_shift_384px": 0.0,
+    "max_anchor_shift_384px": 0.0,
+    "minimum_top_roof_coverage": 1.0,
+    "minimum_top_12pct_roof_area": 0.9198717948717948,
+    "source_registration": {
+      "source_sha256": "afcd13dbc02c1c08911e8a8a992edf477eae09791596e1e17a0066fc2943174f",
+      "first_frame": 58,
+      "end_frame_exclusive": 217,
+      "analysis_size": [
+        512,
+        270
+      ],
+      "reference_frame": 288,
+      "frame_to_reference_fit": "Measured distant-ridge similarity; matrix maps stabilized reference coordinates into the recorded frame, before crop and resize.",
+      "reference_center_and_half_height": [
+        285.0430579916132,
+        86.92488966157335,
+        113.63841335742377
+      ],
+      "anchor_count_min": 13,
+      "anchor_count_max": 20,
+      "fit_rmse_512px_mean": 0.4307430874511992,
+      "fit_rmse_512px_max": 0.6998807094244399,
+      "bad_registration_frames": 0,
+      "clock_stretch": "89/20"
+    }
+  },
+  "encode_fidelity": {
+    "samples_compared": 720,
+    "mean_luma_ssim": 0.9983967597222223,
+    "p05_luma_ssim": 0.99830595,
+    "min_luma_ssim": 0.998021
+  },
+  "failed_gates": [],
+  "passed": true
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 1904721,
+  "seconds": 3600,
+  "samples_per_channel": 172800000,
+  "gain_db": -22.4,
+  "preview": false,
+  "deep_canvas_drops": 95269,
+  "seam_patter_drops": 50683
+}

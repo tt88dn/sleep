@@ -13,6 +13,10 @@ Look in [GitHub Releases](https://github.com/tt88dn/sleep/releases) for both MP4
 
 [Rain on the Window and Water at Dusk](filmed/README.md) use camera footage instead of illustrations, with the same original hour-long soundscapes. Their 60 fps delivery is interpolated from footage shot at 23.976 and 29.970 fps. The footage is credited and separately licensed; it is not bundled as reusable stock. See [filmed video metadata](filmed/YOUTUBE.md) and the [release archive](https://github.com/tt88dn/sleep/releases).
 
+## Tent Rain
+
+[Rain on tent canvas](tent/README.md) pairs real footage of a misty valley from under a tent with a new hour of soft, irregular rain on fabric. It is distinct from the earlier rain-on-glass mix and uses its own [listener research](research/tent-rain-listener-notes-2026-12-17.md).
+
 ## Research and listener discussions
 
 [Research notes](audio/RESEARCH.md) distinguish the evidence for self-reported sleep quality with music from weaker evidence for continuous noise. [Public listener discussions](research/listener-discussion-2026-12-17.md) suggest checking for abrupt sounds, audible repetition and bright screens. They are a small self-selected sample, not a clinical finding or a survey. Neither source establishes that these specific mixes improve sleep.

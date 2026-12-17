@@ -1,0 +1,100 @@
+name: Publish Sleep v1.0.0
+'on':
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish both reviewed one-hour masters as v1.0.0
+        type: boolean
+        required: true
+        default: false
+  push:
+    branches: [main]
+
+permissions: {}
+concurrency:
+  group: sleep-release-v1
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: >-
+      github.repository == 'tt88dn/sleep' &&
+      github.repository_id == '1500306297' && !github.event.repository.fork &&
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'workflow_dispatch' && inputs.publish == true) ||
+       (github.event_name == 'push' && github.event.head_commit.message == 'release: sleep-v1.0.0'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.16'
+      - name: Install render dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python3 -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+      - name: Render and check both masters
+        run: bash scripts/render.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sleep-masters-${{ github.run_attempt }}
+          path: |
+            dist/rain-window-60min.mp4
+            dist/moonlit-ambient-60min.mp4
+            dist/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
+
+  publish:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: sleep-masters-${{ github.run_attempt }}
+          path: media
+          digest-mismatch: error
+      - name: Reserve new tag, validate draft uploads and publish once
+        working-directory: media
+        shell: bash
+        env:
+          GH_REPO: tt88dn/sleep
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v1.0.0
+          files=(rain-window-60min.mp4 moonlit-ambient-60min.mp4 SHA256SUMS)
+          for f in "${files[@]}"; do
+            [[ -f "$f" && ! -L "$f" && -s "$f" ]]
+            (( $(stat -c%s "$f") < 536870912 ))
+          done
+          sha256sum "${files[0]}" "${files[1]}" | cmp - SHA256SUMS
+          api="repos/$GH_REPO"
+          [[ $(gh api "$api/git/ref/heads/main" --jq .object.sha) == "$GITHUB_SHA" ]]
+          tags=$(gh api --paginate "$api/releases?per_page=100" --jq '.[].tag_name')
+          if grep -Fqx "$tag" <<< "$tags"; then echo "Release exists" >&2; exit 1; fi
+          # POST creates a new ref or fails. Never move or delete an existing tag.
+          gh api --method POST "$api/git/refs" -f ref="refs/tags/$tag" -f sha="$GITHUB_SHA" --silent
+          gh release create "$tag" --verify-tag --draft --target "$GITHUB_SHA" \
+            --title "Sleep $tag" --notes "Two hour-long stereo soundscapes. Verify downloads with sha256sum -c SHA256SUMS." \
+            "${files[@]}"
+          draft=$(gh api "$api/releases?per_page=100" | jq -ce --arg t "$tag" '
+            map(select(.tag_name == $t and .draft)) | select(length == 1) | .[0] | select(.assets | length == 3)')
+          for f in "${files[@]}"; do
+            hash=$(sha256sum "$f" | cut -d' ' -f1)
+            jq -e --arg n "$f" --arg h "sha256:$hash" \
+              'any(.assets[]; .state == "uploaded" and .name == $n and .digest == $h)' <<< "$draft"
+          done
+          id=$(jq -er '.id | numbers' <<< "$draft")
+          [[ $(gh api "$api/git/ref/tags/$tag" --jq .object.sha) == "$GITHUB_SHA" ]]
+          gh api --method PATCH "$api/releases/$id" -F draft=false --jq .html_url

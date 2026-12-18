@@ -1,0 +1,98 @@
+{
+  "checked_utc_date": "2026-12-18",
+  "sources": [
+    {
+      "id": 30243431,
+      "selected": true,
+      "title": "Rustic Wooden Ceiling Fan in Motion",
+      "by": "Sergei Starostin",
+      "published": "2025-01-15",
+      "listing": "https://www.pexels.com/video/rustic-wooden-ceiling-fan-in-motion-30243431/",
+      "download": "https://www.pexels.com/download/video/30243431/",
+      "effective_url": "https://videos.pexels.com/video-files/30243431/12966130_3840_2160_30fps.mp4",
+      "listing_seconds": 39,
+      "listing_fps": 29.97,
+      "required_sha256": "e321f73f336f2f7c4e9c7b1d470562e167078d32b3ad55cbf4ce349f80df76c9",
+      "decision": "The early wide shot keeps the shaft, timber and moving blades in view. Exclude the later push-in. The cool shadows and warm wood remain visible after grading.",
+      "file": {
+        "filename": "30243431.mp4",
+        "bytes": 119413804,
+        "sha256": "e321f73f336f2f7c4e9c7b1d470562e167078d32b3ad55cbf4ce349f80df76c9"
+      },
+      "probe": {
+        "width": 3840,
+        "height": 2160,
+        "codec_name": "h264",
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30000/1001",
+        "avg_frame_rate": "30000/1001",
+        "duration": "39.572867",
+        "duration_ts": 1187186,
+        "time_base": "1/30000",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "video_packet_count": 1186,
+        "unique_sorted_pts": 1186,
+        "fixed_duration_ticks": 1001,
+        "all_presentation_times_regular": true,
+        "has_audio": false
+      }
+    },
+    {
+      "id": 36989627,
+      "selected": false,
+      "title": "Moody Indoor View of Window with Blowing Curtain",
+      "by": "Kadir Altıntaş",
+      "published": "2026-04-08",
+      "listing": "https://www.pexels.com/video/moody-indoor-view-of-window-with-blowing-curtain-36989627/",
+      "download": "https://www.pexels.com/download/video/36989627/",
+      "effective_url": "https://videos.pexels.com/video-files/36989627/15669850_3840_2160_25fps.mp4",
+      "listing_seconds": 21,
+      "listing_fps": 25,
+      "required_sha256": "78070bb96a9b0731e21c2e1ec8ef1cd7a3721773f1da4e8fbff18f0a9cf954fc",
+      "decision": "Screened as an alternative. Window and kitchen details attracted attention while the fan footage retained smooth blade motion. No curtain footage enters either edit.",
+      "file": {
+        "filename": "36989627.mp4",
+        "bytes": 75675066,
+        "sha256": "78070bb96a9b0731e21c2e1ec8ef1cd7a3721773f1da4e8fbff18f0a9cf954fc"
+      },
+      "probe": {
+        "width": 3840,
+        "height": 2160,
+        "codec_name": "h264",
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "25/1",
+        "avg_frame_rate": "25/1",
+        "duration": "21.120000",
+        "duration_ts": 270336,
+        "time_base": "1/12800",
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "video_packet_count": 528,
+        "unique_sorted_pts": 528,
+        "fixed_duration_ticks": 512,
+        "all_presentation_times_regular": true,
+        "has_audio": false
+      }
+    }
+  ],
+  "license_name": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "terms_url": "https://www.pexels.com/terms-of-service/",
+  "terms_version_seen": "2026-10-20",
+  "sections": [
+    5,
+    6
+  ],
+  "use": "Edited audiovisual work combining retimed, registered recorded picture with a new hour-long synthesized stereo sound design. Attribution retained. No standalone stock in the handoff package.",
+  "source_limit": "Publisher listing, CDN file, checksum and presentation timestamps establish the supplied media. Camera originals and sensor timing were unavailable. No assertion about acquisition cadence or physical rotation.",
+  "credit": "Footage by Sergei Starostin via Pexels, clip 30243431. Original stereo sound design and edit for The Distant Fan."
+}

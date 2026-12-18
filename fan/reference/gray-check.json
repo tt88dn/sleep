@@ -1,0 +1,132 @@
+{
+  "files": {
+    "preview": {
+      "filename": "distant-fan-preview-24s.mp4",
+      "bytes": 12507149,
+      "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+    },
+    "master": {
+      "filename": "distant-fan-60min.mp4",
+      "bytes": 1875756898,
+      "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+    }
+  },
+  "color_path": "Input and output are limited-range YUV. Resizing specifies TV in and TV out. Grade in YUV code space. No full-to-limited or limited-to-full production conversion. Headers expressly describe BT.709 limited.",
+  "test": "As a further control, feed a legal YUV420p grayscale step chart after the creative grade into the same encoder and master metadata path. Decode 12 frames. Test inside each patch and require the median to be within one code of the input. This test does not bypass the separate header inspection of both deliverables.",
+  "mux_headers": {
+    "preview": {
+      "mp4_nclx_hex": "00010001000100",
+      "h264_vui": {
+        "video_full_range_flag": 0,
+        "colour_primaries": 1,
+        "transfer_characteristics": 1,
+        "matrix_coefficients": 1
+      },
+      "interpretation": "SDR BT.709 limited, 8-bit YUV 4:2:0"
+    },
+    "master": {
+      "mp4_nclx_hex": "00010001000100",
+      "h264_vui": {
+        "video_full_range_flag": 0,
+        "colour_primaries": 1,
+        "transfer_characteristics": 1,
+        "matrix_coefficients": 1
+      },
+      "interpretation": "SDR BT.709 limited, 8-bit YUV 4:2:0"
+    }
+  },
+  "plate_headers": {
+    "mp4_nclx_hex": "00010001000100",
+    "h264_vui": {
+      "video_full_range_flag": 0,
+      "colour_primaries": 1,
+      "transfer_characteristics": 1,
+      "matrix_coefficients": 1
+    },
+    "interpretation": "SDR BT.709 limited, 8-bit YUV 4:2:0"
+  },
+  "plate_manifest": {
+    "filename": "gray-reference-mux.mp4",
+    "bytes": 2955,
+    "sha256": "f20e81b9ef95233518deda0a6e7a1794c2848acde61bb348d543a18bb6172cbc"
+  },
+  "measurements": [
+    {
+      "input_y": 16,
+      "output_median": 16.0,
+      "output_min": 16,
+      "output_max": 16
+    },
+    {
+      "input_y": 20,
+      "output_median": 20.0,
+      "output_min": 20,
+      "output_max": 20
+    },
+    {
+      "input_y": 24,
+      "output_median": 24.0,
+      "output_min": 24,
+      "output_max": 24
+    },
+    {
+      "input_y": 32,
+      "output_median": 32.0,
+      "output_min": 32,
+      "output_max": 32
+    },
+    {
+      "input_y": 48,
+      "output_median": 48.0,
+      "output_min": 48,
+      "output_max": 48
+    },
+    {
+      "input_y": 64,
+      "output_median": 64.0,
+      "output_min": 64,
+      "output_max": 64
+    },
+    {
+      "input_y": 96,
+      "output_median": 96.0,
+      "output_min": 96,
+      "output_max": 96
+    },
+    {
+      "input_y": 128,
+      "output_median": 128.0,
+      "output_min": 128,
+      "output_max": 128
+    },
+    {
+      "input_y": 160,
+      "output_median": 160.0,
+      "output_min": 160,
+      "output_max": 160
+    },
+    {
+      "input_y": 200,
+      "output_median": 200.0,
+      "output_min": 200,
+      "output_max": 200
+    },
+    {
+      "input_y": 220,
+      "output_median": 220.0,
+      "output_min": 220,
+      "output_max": 220
+    },
+    {
+      "input_y": 235,
+      "output_median": 235.0,
+      "output_min": 235,
+      "output_max": 235
+    }
+  ],
+  "minimum_and_maximum_chroma": [
+    128,
+    128
+  ],
+  "status": "pass"
+}

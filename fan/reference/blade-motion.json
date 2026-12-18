@@ -1,0 +1,329 @@
+{
+  "files": {
+    "source": {
+      "filename": "30243431.mp4",
+      "bytes": 119413804,
+      "sha256": "e321f73f336f2f7c4e9c7b1d470562e167078d32b3ad55cbf4ce349f80df76c9"
+    },
+    "preview": {
+      "filename": "distant-fan-preview-24s.mp4",
+      "bytes": 12507149,
+      "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+    },
+    "master": {
+      "filename": "distant-fan-60min.mp4",
+      "bytes": 1875756898,
+      "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+    }
+  },
+  "comparison": {
+    "source": "First 300 decoded native file frames, 0 through 9.9766 seconds, including all frames contributing to the edit.",
+    "mux": "Frames 600 through 1199, [10,20) s including the wrap at 16 s and the forward overlap through about 18.56 s.",
+    "matching_masters": "All 600 downscaled luma planes are byte identical for preview and master. The digest covers their 640 × 360 limited-range Y planes in order.",
+    "downscaled_Y_sha256": "bf21b63f873ac5710af6b6ce353d23ff6be4a6d3601f103d17fbee50a8770b94",
+    "method": "At 640 × 360 sample 360 directions and 18 radii across an ellipse with axis ratio 0.46 and major axis tilted 0.31 radians. Use radii 115 through 202 pixels for the outer blade. Subtract the temporal median at each angle and normalize by temporal deviation with a floor of two codes. Unwrap the phase of the third angular Fourier harmonic and divide by three. Compute temporal power per sampled position using a Hann window. Per-step changes are at each file’s native cadence.",
+    "limits": "The phase tracks appearance in sampled film. It cannot identify sensor frame rate, physical RPM, shutter, direction before sampling, or undo aliasing. Radial angles are approximate under perspective. The near-hub ring includes hardware and almost uniform surfaces. Some near-hub proxy steps go backwards in both files, so that ring is unsuitable for tracking the moving blade. Reported separately for sensitivity. No claim of flicker safety.",
+    "source_phase_mapping": "At each output sample, apply the actual temporal exposure and overlap weights to the threefold source phase, then subtract a constant median offset from the difference to the output proxy.",
+    "source_to_edit_absolute_phase_error_degrees": {
+      "minimum": 0.002209,
+      "p01": 0.007644,
+      "median": 1.321566,
+      "p99": 4.239598,
+      "maximum": 4.346457
+    }
+  },
+  "source": {
+    "frame_count": 300,
+    "tested_step_count": 299,
+    "nominal_fps": 29.97002997002997,
+    "from_seconds": 0,
+    "center_xy": [
+      349,
+      186
+    ],
+    "degrees_per_sample_proxy": {
+      "minimum": 3.463867,
+      "p01": 3.926288,
+      "median": 5.62867,
+      "p99": 7.503689,
+      "maximum": 7.835781
+    },
+    "nonpositive_outer_steps": 0,
+    "apparent_degrees_traversed": 1666.127069,
+    "apparent_blade_pass_hz": 1.391691,
+    "dominant_temporal_bin_hz": 1.398601,
+    "temporal_luma_energy": {
+      "5.0hz_up_pct": 11.953919,
+      "8.0hz_up_pct": 4.707732,
+      "12.0hz_up_pct": 1.451127
+    },
+    "blade_Y": {
+      "minimum": 17.0,
+      "p01": 18.0,
+      "median": 37.0,
+      "p99": 78.0,
+      "maximum": 100.0
+    },
+    "blade_mean_Y": {
+      "minimum": 37.655094,
+      "p01": 37.861358,
+      "median": 40.769831,
+      "p99": 45.241432,
+      "maximum": 45.405247
+    },
+    "absolute_mean_blade_Y_step": {
+      "minimum": 0.000156,
+      "p01": 0.008304,
+      "median": 0.248764,
+      "p99": 0.651708,
+      "maximum": 0.687035
+    },
+    "whole_frame_mean_Y": {
+      "minimum": 42.793003,
+      "p01": 42.909481,
+      "median": 44.644614,
+      "p99": 46.752514,
+      "maximum": 47.04434
+    },
+    "absolute_whole_frame_mean_Y_step": {
+      "minimum": 0.002391,
+      "p01": 0.002942,
+      "median": 0.193841,
+      "p99": 0.481433,
+      "maximum": 0.55697
+    },
+    "blade_mean_absolute_pixel_delta": {
+      "minimum": 2.927932,
+      "p01": 3.022324,
+      "median": 3.691512,
+      "p99": 4.435389,
+      "maximum": 4.6625
+    },
+    "blade_pixel_delta_p95_per_frame": {
+      "minimum": 16.0,
+      "p01": 18.98,
+      "median": 23.0,
+      "p99": 28.0,
+      "maximum": 28.0
+    },
+    "sensitivity_by_ring": {
+      "100-155": {
+        "negative_or_zero_steps": 0,
+        "degrees_per_frame": {
+          "minimum": 2.426485,
+          "p01": 3.060317,
+          "median": 5.615635,
+          "p99": 8.40281,
+          "maximum": 8.655157
+        }
+      },
+      "108-189": {
+        "negative_or_zero_steps": 0,
+        "degrees_per_frame": {
+          "minimum": 3.148998,
+          "p01": 3.893612,
+          "median": 5.644764,
+          "p99": 7.591661,
+          "maximum": 7.842375
+        }
+      },
+      "115-202": {
+        "negative_or_zero_steps": 0,
+        "degrees_per_frame": {
+          "minimum": 3.463867,
+          "p01": 3.926288,
+          "median": 5.62867,
+          "p99": 7.503689,
+          "maximum": 7.835781
+        }
+      },
+      "64-210": {
+        "negative_or_zero_steps": 0,
+        "degrees_per_frame": {
+          "minimum": 2.303001,
+          "p01": 2.792444,
+          "median": 5.892111,
+          "p99": 7.840557,
+          "maximum": 8.286314
+        }
+      },
+      "55-85": {
+        "negative_or_zero_steps": 33,
+        "degrees_per_frame": {
+          "minimum": -12.188796,
+          "p01": -5.933872,
+          "median": 6.145382,
+          "p99": 11.481472,
+          "maximum": 14.967963
+        }
+      }
+    }
+  },
+  "export": {
+    "frame_count": 600,
+    "tested_step_count": 599,
+    "nominal_fps": 60,
+    "from_seconds": 10,
+    "center_xy": [
+      355,
+      192
+    ],
+    "degrees_per_sample_proxy": {
+      "minimum": 0.827729,
+      "p01": 1.006678,
+      "median": 1.519686,
+      "p99": 1.897869,
+      "maximum": 1.963028
+    },
+    "nonpositive_outer_steps": 0,
+    "apparent_degrees_traversed": 897.631467,
+    "apparent_blade_pass_hz": 0.749275,
+    "dominant_temporal_bin_hz": 0.8,
+    "temporal_luma_energy": {
+      "5.0hz_up_pct": 0.250196,
+      "8.0hz_up_pct": 0.112347,
+      "12.0hz_up_pct": 0.083439
+    },
+    "blade_Y": {
+      "minimum": 18.0,
+      "p01": 19.0,
+      "median": 32.0,
+      "p99": 54.0,
+      "maximum": 65.0
+    },
+    "blade_mean_Y": {
+      "minimum": 31.972069,
+      "p01": 32.024631,
+      "median": 33.435648,
+      "p99": 34.895548,
+      "maximum": 34.941975
+    },
+    "absolute_mean_blade_Y_step": {
+      "minimum": 0.000309,
+      "p01": 0.000927,
+      "median": 0.050926,
+      "p99": 0.139774,
+      "maximum": 0.157097
+    },
+    "whole_frame_mean_Y": {
+      "minimum": 32.652383,
+      "p01": 32.70139,
+      "median": 33.609099,
+      "p99": 34.406762,
+      "maximum": 34.445977
+    },
+    "absolute_whole_frame_mean_Y_step": {
+      "minimum": 3.9e-05,
+      "p01": 0.001135,
+      "median": 0.024839,
+      "p99": 0.105142,
+      "maximum": 0.123034
+    },
+    "blade_mean_absolute_pixel_delta": {
+      "minimum": 0.406173,
+      "p01": 0.425127,
+      "median": 0.503549,
+      "p99": 0.609725,
+      "maximum": 0.75679
+    },
+    "blade_pixel_delta_p95_per_frame": {
+      "minimum": 2.0,
+      "p01": 2.0,
+      "median": 2.0,
+      "p99": 3.0,
+      "maximum": 3.0
+    },
+    "sensitivity_by_ring": {
+      "100-155": {
+        "negative_or_zero_steps": 0,
+        "degrees_per_frame": {
+          "minimum": 0.200688,
+          "p01": 0.314893,
+          "median": 1.578468,
+          "p99": 2.108385,
+          "maximum": 2.1933
+        }
+      },
+      "108-189": {
+        "negative_or_zero_steps": 0,
+        "degrees_per_frame": {
+          "minimum": 0.709265,
+          "p01": 0.911369,
+          "median": 1.52223,
+          "p99": 1.927806,
+          "maximum": 1.984961
+        }
+      },
+      "115-202": {
+        "negative_or_zero_steps": 0,
+        "degrees_per_frame": {
+          "minimum": 0.827729,
+          "p01": 1.006678,
+          "median": 1.519686,
+          "p99": 1.897869,
+          "maximum": 1.963028
+        }
+      },
+      "64-210": {
+        "negative_or_zero_steps": 0,
+        "degrees_per_frame": {
+          "minimum": 0.343623,
+          "p01": 0.503346,
+          "median": 1.627547,
+          "p99": 1.990991,
+          "maximum": 2.043638
+        }
+      },
+      "55-85": {
+        "negative_or_zero_steps": 54,
+        "degrees_per_frame": {
+          "minimum": -1.210215,
+          "p01": -0.979503,
+          "median": 1.886235,
+          "p99": 3.673458,
+          "maximum": 3.734767
+        }
+      }
+    },
+    "wrap": {
+      "seconds": 16,
+      "before_after_frames": [
+        959,
+        960
+      ],
+      "phase_step_degrees_proxy": 1.24554,
+      "mean_absolute_blade_pixel_delta": 0.634259,
+      "p95_absolute_blade_pixel_delta": 2.0,
+      "absolute_mean_blade_Y_step": 0.04784,
+      "absolute_whole_frame_mean_Y_step": 0.05582,
+      "ratio_vs_median_blade_delta": 1.259577,
+      "phase_steps_5_before_through_5_after": [
+        1.295366,
+        1.195597,
+        1.25502,
+        1.216498,
+        1.240135,
+        1.24554,
+        1.363651,
+        1.368657,
+        1.338586,
+        1.360727,
+        1.43148
+      ],
+      "blade_deltas_5_before_through_5_after": [
+        0.479012,
+        0.4625,
+        0.460185,
+        0.495679,
+        0.454938,
+        0.634259,
+        0.502469,
+        0.466204,
+        0.449537,
+        0.48179,
+        0.417901
+      ]
+    }
+  },
+  "status": "pass"
+}

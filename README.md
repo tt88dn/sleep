@@ -36,3 +36,7 @@ bash scripts/render.sh
 ```
 
 The visuals use a designed low-motion cycle; the audio was synthesized as a whole hour, not looped from a short recording. See the technical notes for what was checked by decoding and what was reviewed in excerpts. Different toolchain builds may produce different bytes; use the checksum listed with the corresponding release.
+
+## The Distant Fan
+
+[The Distant Fan](fan/README.md) pairs an actual filmed wooden fan with a new, continuously synthesized hour of steady airflow and low motor texture. The picture repeats an eight-second edited cycle; the audio does not loop. The 60 fps export is interpolated from the supplied 29.97 fps footage. See the [sound and evidence notes](fan/SOUND-NOTES.md), the [technical review](fan/TECHNICAL-REVIEW.md), and the [proposed YouTube metadata](fan/YOUTUBE.md).

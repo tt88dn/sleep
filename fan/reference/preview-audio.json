@@ -1,0 +1,495 @@
+{
+  "file": {
+    "filename": "distant-fan-preview-24s.mp4",
+    "bytes": 12507149,
+    "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+  },
+  "decoded_pcm": {
+    "filename": "preview-decoded.f32",
+    "bytes": 9216000,
+    "sha256": "82cc06b2c0686dac69dc2ea05e2541f80dd67780f50256d02f54cae5195dcd84"
+  },
+  "decoded_samples_per_channel": 1152000,
+  "ebu_r128": {
+    "integrated_lufs": -26.6,
+    "range_lu": 0.2,
+    "true_peak_dbtp": -14.8
+  },
+  "ffmpeg_ebur128_log": "Integrated loudness:\n    I:         -26.6 LUFS\n    Threshold: -36.8 LUFS\n\n  Loudness range:\n    LRA:         0.2 LU\n    Threshold: -46.5 LUFS\n    LRA low:   -26.6 LUFS\n    LRA high:  -26.4 LUFS\n\n  True peak:\n    Peak:      -14.8 dBFS",
+  "aac_strict_decode_exit_code": 0,
+  "agrees_with_direct_decode": true,
+  "level_and_fade": {
+    "body_analysis_start_s": 2,
+    "body_analysis_end_exclusive_s": 22,
+    "whole_file_peak_dbfs": -14.8164,
+    "max_abs_adjacent_step_LR": [
+      0.014113,
+      0.014421
+    ],
+    "nonfinite_samples": 0,
+    "distinct_one_second_stereo_digests": 24,
+    "one_second_blocks": 24,
+    "body_10ms_windows_below_minus_60_dbfs_LR": [
+      0,
+      0
+    ],
+    "body_10ms_minimum_dbfs_LR": [
+      -34.089651,
+      -34.580159
+    ],
+    "body_level_windows": {
+      "10ms": {
+        "count": 2000,
+        "rms_dbfs": {
+          "minimum": -34.312355,
+          "p01": -33.017076,
+          "median": -28.834429,
+          "p99": -24.885038,
+          "maximum": -23.618426
+        },
+        "std_db": 1.753154
+      },
+      "100ms": {
+        "count": 200,
+        "rms_dbfs": {
+          "minimum": -30.421671,
+          "p01": -30.018057,
+          "median": -28.565348,
+          "p99": -27.21622,
+          "maximum": -26.86489
+        },
+        "std_db": 0.64493
+      },
+      "1000ms": {
+        "count": 20,
+        "rms_dbfs": {
+          "minimum": -28.863142,
+          "p01": -28.838639,
+          "median": -28.445974,
+          "p99": -28.142759,
+          "maximum": -28.116666
+        },
+        "std_db": 0.188953
+      },
+      "3000ms": {
+        "count": 6,
+        "rms_dbfs": {
+          "minimum": -28.567117,
+          "p01": -28.565962,
+          "median": -28.534208,
+          "p99": -28.366077,
+          "maximum": -28.359699
+        },
+        "std_db": 0.068936
+      },
+      "10000ms": {
+        "count": 2,
+        "rms_dbfs": {
+          "minimum": -28.510408,
+          "p01": -28.509885,
+          "median": -28.484255,
+          "p99": -28.458625,
+          "maximum": -28.458102
+        },
+        "std_db": 0.026153
+      }
+    },
+    "envelope_line": {
+      "peak_modulation_db": 0.246611,
+      "frequency_hz": 5.15,
+      "method": "Hann amplitude spectrum of 50 ms RMS in dB from 0.05 to 8 Hz"
+    },
+    "fade_in": {
+      "duration_s": 1.25,
+      "measured_from": "start",
+      "rms_10ms_vs_raised_cosine_correlation": 0.964282,
+      "smoothed_rms_sigma40ms_vs_raised_cosine": 0.99706,
+      "smoothed_50_percent_time_s": 0.625,
+      "edge_100ms_dbfs": -70.544595,
+      "sample_at_edge_abs_max": 3.022667982577332e-08
+    },
+    "fade_out": {
+      "duration_s": 1.75,
+      "measured_from": "end",
+      "rms_10ms_vs_raised_cosine_correlation": 0.938866,
+      "smoothed_rms_sigma40ms_vs_raised_cosine": 0.996689,
+      "smoothed_50_percent_time_s": 0.885,
+      "edge_100ms_dbfs": -76.190325,
+      "sample_at_edge_abs_max": 1.531222437733959e-07
+    }
+  },
+  "seams": {
+    "method": "Absolute sample delta at every 8 s picture join, 1024-sample AAC edge and 32768-sample synthesis hop. Comparison positions use a coprime 1021-sample stride. Neighbour level windows are 250 ms on either side.",
+    "picture_edges": {
+      "edges": 2,
+      "abs_step_l": {
+        "minimum": 0.004644,
+        "p01": 0.00465,
+        "median": 0.004964,
+        "p99": 0.005278,
+        "maximum": 0.005285
+      },
+      "abs_step_r": {
+        "minimum": 0.003525,
+        "p01": 0.003539,
+        "median": 0.00426,
+        "p99": 0.00498,
+        "maximum": 0.004995
+      },
+      "largest_step_dbfs": -45.539745
+    },
+    "aac_edges": {
+      "edges": 1124,
+      "abs_step_l": {
+        "minimum": 1e-06,
+        "p01": 1.3e-05,
+        "median": 0.001797,
+        "p99": 0.006891,
+        "maximum": 0.010888
+      },
+      "abs_step_r": {
+        "minimum": 1e-06,
+        "p01": 1.2e-05,
+        "median": 0.001749,
+        "p99": 0.00659,
+        "maximum": 0.010644
+      },
+      "largest_step_dbfs": -39.26123
+    },
+    "synthesis_edges": {
+      "edges": 35,
+      "abs_step_l": {
+        "minimum": 1e-06,
+        "p01": 8.2e-05,
+        "median": 0.001848,
+        "p99": 0.006828,
+        "maximum": 0.006907
+      },
+      "abs_step_r": {
+        "minimum": 2.3e-05,
+        "p01": 2.6e-05,
+        "median": 0.001335,
+        "p99": 0.006381,
+        "maximum": 0.006494
+      },
+      "largest_step_dbfs": -43.213593
+    },
+    "control": {
+      "edges": 1129,
+      "abs_step_l": {
+        "minimum": 0.0,
+        "p01": 6e-06,
+        "median": 0.00188,
+        "p99": 0.007179,
+        "maximum": 0.010454
+      },
+      "abs_step_r": {
+        "minimum": 0.0,
+        "p01": 8e-06,
+        "median": 0.001776,
+        "p99": 0.007252,
+        "maximum": 0.009732
+      },
+      "largest_step_dbfs": -39.614353
+    },
+    "absolute_250ms_level_difference_db_LR": [
+      {
+        "minimum": 0.195978,
+        "p01": 0.200819,
+        "median": 0.438007,
+        "p99": 0.675195,
+        "maximum": 0.680036
+      },
+      {
+        "minimum": 0.243857,
+        "p01": 0.247883,
+        "median": 0.445138,
+        "p99": 0.642393,
+        "maximum": 0.646419
+      }
+    ],
+    "worst_level_edge": [
+      8,
+      0.680036,
+      0.646419,
+      0.004644,
+      0.003525
+    ],
+    "worst_sample_edge": [
+      16,
+      0.195978,
+      0.243857,
+      0.005285,
+      0.004995
+    ],
+    "edge_fields": [
+      "second",
+      "delta_l_db",
+      "delta_r_db",
+      "step_l",
+      "step_r"
+    ],
+    "correlation_of_consecutive_8s_left_blocks": {
+      "minimum": -0.004009,
+      "p01": -0.003978,
+      "median": -0.002478,
+      "p99": -0.000978,
+      "maximum": -0.000947
+    }
+  },
+  "spectrum": {
+    "method": "Mean one-sided power from non-overlapping 1 s Hann spectra, 1 Hz bins. Evaluate local maxima 35 Hz to 14.5 kHz against a centered 17-bin median. Flag above 8 dB. Bin prominence does not establish audibility.",
+    "seconds_averaged": 20,
+    "narrow_lines": {
+      "L": {
+        "strongest_bin_hz": 3138,
+        "prominence_db": 3.15367,
+        "bins_over_8db": 0,
+        "top_five_hz_and_db": [
+          [
+            3138,
+            3.15367
+          ],
+          [
+            13981,
+            3.027767
+          ],
+          [
+            382,
+            3.010922
+          ],
+          [
+            14290,
+            2.978437
+          ],
+          [
+            7284,
+            2.955807
+          ]
+        ]
+      },
+      "R": {
+        "strongest_bin_hz": 5766,
+        "prominence_db": 3.533906,
+        "bins_over_8db": 0,
+        "top_five_hz_and_db": [
+          [
+            5766,
+            3.533906
+          ],
+          [
+            382,
+            3.507822
+          ],
+          [
+            9580,
+            3.41765
+          ],
+          [
+            7737,
+            3.263845
+          ],
+          [
+            12972,
+            3.139057
+          ]
+        ]
+      },
+      "mono": {
+        "strongest_bin_hz": 382,
+        "prominence_db": 3.370647,
+        "bins_over_8db": 0,
+        "top_five_hz_and_db": [
+          [
+            382,
+            3.370647
+          ],
+          [
+            3138,
+            3.156836
+          ],
+          [
+            11530,
+            3.132886
+          ],
+          [
+            8894,
+            3.001004
+          ],
+          [
+            1448,
+            2.970386
+          ]
+        ]
+      }
+    },
+    "shorter_blocks_at_least_16s": 1,
+    "strongest_local_block": {
+      "from_s": 2,
+      "to_s": 22,
+      "strongest_bin_hz": 382,
+      "prominence_db": 3.370647,
+      "bins_over_8db": 0,
+      "top_five_hz_and_db": [
+        [
+          382,
+          3.370647
+        ],
+        [
+          3138,
+          3.156836
+        ],
+        [
+          11530,
+          3.132886
+        ],
+        [
+          8894,
+          3.001004
+        ],
+        [
+          1448,
+          2.970386
+        ]
+      ]
+    },
+    "local_block_alerts_over_8db": 0,
+    "positive_control_only_in_memory": {
+      "tone_hz": 917,
+      "peak_dbfs": -46,
+      "detected": {
+        "strongest_bin_hz": 917,
+        "prominence_db": 17.906721,
+        "bins_over_8db": 1,
+        "top_five_hz_and_db": [
+          [
+            917,
+            17.906721
+          ],
+          [
+            381,
+            4.317795
+          ],
+          [
+            8894,
+            3.711623
+          ],
+          [
+            5766,
+            3.683604
+          ],
+          [
+            12972,
+            3.555375
+          ]
+        ]
+      }
+    },
+    "mono_octave_levels_dbfs": {
+      "31": -50.02434,
+      "62": -37.207786,
+      "125": -34.6861,
+      "250": -33.436028,
+      "500": -36.021519,
+      "1000": -39.685841,
+      "2000": -44.711122,
+      "4000": -51.493265,
+      "8000": -63.183148,
+      "16000": -80.922042
+    },
+    "motor_bands": [
+      {
+        "hz": [
+          45,
+          155
+        ],
+        "left_dbfs": -33.288619,
+        "right_dbfs": -33.252211,
+        "mono_dbfs": -33.276072,
+        "mono_minus_left_db": 0.012546,
+        "mono_minus_right_db": -0.023862,
+        "mono_minus_mean_channel_power_db": -0.005696,
+        "retention_pass": true,
+        "inverted_R_control_mono_dbfs": -62.095423,
+        "control_minus_mean_channel_power_db": -28.825046,
+        "inverted_R_control_passed_retention": false
+      },
+      {
+        "hz": [
+          50,
+          70
+        ],
+        "left_dbfs": -38.752067,
+        "right_dbfs": -38.71447,
+        "mono_dbfs": -38.735746,
+        "mono_minus_left_db": 0.016321,
+        "mono_minus_right_db": -0.021276,
+        "mono_minus_mean_channel_power_db": -0.002518,
+        "retention_pass": true,
+        "inverted_R_control_mono_dbfs": -71.101689,
+        "control_minus_mean_channel_power_db": -32.368461,
+        "inverted_R_control_passed_retention": false
+      },
+      {
+        "hz": [
+          105,
+          133
+        ],
+        "left_dbfs": -37.532768,
+        "right_dbfs": -37.530985,
+        "mono_dbfs": -37.536187,
+        "mono_minus_left_db": -0.003419,
+        "mono_minus_right_db": -0.005202,
+        "mono_minus_mean_channel_power_db": -0.00431,
+        "retention_pass": true,
+        "inverted_R_control_mono_dbfs": -67.566672,
+        "control_minus_mean_channel_power_db": -30.034795,
+        "inverted_R_control_passed_retention": false
+      },
+      {
+        "hz": [
+          155,
+          202
+        ],
+        "left_dbfs": -38.341882,
+        "right_dbfs": -38.374829,
+        "mono_dbfs": -38.369717,
+        "mono_minus_left_db": -0.027835,
+        "mono_minus_right_db": 0.005113,
+        "mono_minus_mean_channel_power_db": -0.011392,
+        "retention_pass": true,
+        "inverted_R_control_mono_dbfs": -64.175742,
+        "control_minus_mean_channel_power_db": -25.817417,
+        "inverted_R_control_passed_retention": false
+      },
+      {
+        "hz": [
+          211,
+          262
+        ],
+        "left_dbfs": -38.068503,
+        "right_dbfs": -38.057013,
+        "mono_dbfs": -38.076659,
+        "mono_minus_left_db": -0.008156,
+        "mono_minus_right_db": -0.019645,
+        "mono_minus_mean_channel_power_db": -0.013904,
+        "retention_pass": true,
+        "inverted_R_control_mono_dbfs": -63.016082,
+        "control_minus_mean_channel_power_db": -24.953328,
+        "inverted_R_control_passed_retention": false
+      }
+    ],
+    "mono_test": "Arithmetic mean L+R divided by two. Pass when mono loses at most 1.5 dB against each channel. Compare with a deliberate polarity reversal of R using the identical gate on (L-R)/2. No control is written into either programme."
+  },
+  "repeat_screen": {
+    "method": "Autocorrelation of decoded mono averaged over groups of 32 samples. Relative overlap correction. Screening resolution is 1/1500 s.",
+    "minimum_lag_s": 0.1,
+    "maximum_lag_s": 10.0,
+    "maximum_absolute_correlation": 0.040222,
+    "at_lag_s": 7.104667,
+    "correlation_at_video_period": -0.013954
+  },
+  "stereo_correlation": 0.973384,
+  "method_limit": "Instrumental measurements of decoded AAC only. No human listening assessment. A line screen, waveform comparison and boundary tests cannot exclude all perceptual artifacts.",
+  "status": "pass"
+}

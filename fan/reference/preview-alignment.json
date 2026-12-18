@@ -1,0 +1,43 @@
+{
+  "file": {
+    "filename": "distant-fan-preview-24s.mp4",
+    "bytes": 12507149,
+    "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+  },
+  "decoded_pcm": {
+    "filename": "preview-decoded.f32",
+    "bytes": 9216000,
+    "sha256": "82cc06b2c0686dac69dc2ea05e2541f80dd67780f50256d02f54cae5195dcd84"
+  },
+  "source_f32le_sha256": "b16d80d725416d4ad5d52ff7a3c0fee1ca6533ded7db28f4666228ce57aa9490",
+  "samples_per_channel_compared": 1152000,
+  "zero_lag_correlation_LR": [
+    0.999949,
+    0.999949
+  ],
+  "source_to_residual_db_LR": [
+    39.818678,
+    39.840533
+  ],
+  "body_hop_correlation_LR": [
+    {
+      "minimum": 0.999945,
+      "p01": 0.999946,
+      "median": 0.999949,
+      "p99": 0.999956,
+      "maximum": 0.999956
+    },
+    {
+      "minimum": 0.999946,
+      "p01": 0.999947,
+      "median": 0.99995,
+      "p99": 0.999955,
+      "maximum": 0.999955
+    }
+  ],
+  "tested_full_body_blocks": 30,
+  "hop_samples": 32768,
+  "body_blocks_preferring_adjacent_offset": 0,
+  "method": "Regenerate the complete pre-AAC stereo waveform including fades. Compare every decoded sample on the exact timeline. In every complete non-fade synthesis hop, compare the dot product at zero lag with both one-sample alternatives. No time shifting or gain compensation.",
+  "status": "pass"
+}

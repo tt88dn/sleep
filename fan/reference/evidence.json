@@ -1,0 +1,2246 @@
+{
+  "edition": "The Distant Fan",
+  "review_date_utc": "2026-12-18",
+  "status": "verified",
+  "media": {
+    "preview": {
+      "file": {
+        "filename": "distant-fan-preview-24s.mp4",
+        "bytes": 12507149,
+        "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+      },
+      "relative_path": "delivery/distant-fan-preview-24s.mp4",
+      "media": {
+        "file": {
+          "filename": "distant-fan-preview-24s.mp4",
+          "bytes": 12507149,
+          "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+        },
+        "mux_duration_seconds": 24,
+        "streams": {
+          "video": {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1920,
+            "height": 1080,
+            "coded_width": 1920,
+            "coded_height": 1080,
+            "closed_captions": 0,
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "pix_fmt": "yuv420p",
+            "level": 42,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1",
+            "time_base": "1/60000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 1440000,
+            "duration": "24.000000",
+            "bit_rate": "3899770",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "1440",
+            "extradata_size": 50
+          },
+          "audio": {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 1152000,
+            "duration": "24.000000",
+            "bit_rate": "256444",
+            "nb_frames": "1126",
+            "extradata_size": 5
+          }
+        },
+        "colors": {
+          "mp4_nclx_hex": "00010001000100",
+          "h264_vui": {
+            "video_full_range_flag": 0,
+            "colour_primaries": 1,
+            "transfer_characteristics": 1,
+            "matrix_coefficients": 1
+          },
+          "interpretation": "SDR BT.709 limited, 8-bit YUV 4:2:0"
+        },
+        "video_timeline": {
+          "time_base": "1/60000",
+          "packets": 1440,
+          "first_presentation_tick": 0,
+          "last_presentation_tick": 1439000,
+          "step": 1000,
+          "all_sorted_pts_exact": true,
+          "all_dts_regular": true,
+          "all_packet_durations_exact": true,
+          "keyframes": 12,
+          "closed_keyframe_interval_frames": 120,
+          "eight_second_groups": 3,
+          "unique_compressed_cycle_digests": 1,
+          "first_compressed_cycle_sha256": "f934e32dc0832203d4e173cb3aaba98001875b8303894fdadd31b613555b7f53"
+        },
+        "audio_timeline": {
+          "time_base": "1/48000",
+          "packets_including_preroll": 1126,
+          "encoder_preroll": {
+            "pts": -1024,
+            "duration": 1024,
+            "flags": "KD_"
+          },
+          "all_packet_durations": 1024,
+          "regular_pts_and_dts": true,
+          "first_presented_tick": 0,
+          "last_presented_packet_tick": 1150976,
+          "exclusive_end_tick": 1152000
+        },
+        "audio_video_end_delta_seconds": 0,
+        "decode": {
+          "ffmpeg_status": 0,
+          "decoded_frames": 1440,
+          "decoded_frame_size_bytes": 3110400,
+          "decoded_bytes": 4478976000,
+          "decoded_time_base": "1/60",
+          "first_pts": 0,
+          "last_pts": 1439,
+          "all_decoded_pts_in_order": true,
+          "all_decoded_durations_ticks": 1,
+          "adjacent_matching_checksums": 0,
+          "unique_first_cycle_checksums": 480,
+          "all_framecrc_mismatches_to_first_cycle": 0,
+          "every_internal_wrap_checked": 2,
+          "framecrc_text_sha256": "aa70f6ecbb88704a22386ac5fe1c50ca8283f6e2ac28b85b3794b997a157b210",
+          "method": "Strict full native-resolution decode, no fps conversion. FFmpeg framecrc on every 4:2:0 frame. The summary hash covers each hex checksum followed by LF in display order."
+        },
+        "file_unchanged_at_end_of_scan": true,
+        "status": "pass"
+      },
+      "audio": {
+        "file": {
+          "filename": "distant-fan-preview-24s.mp4",
+          "bytes": 12507149,
+          "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+        },
+        "decoded_pcm": {
+          "filename": "preview-decoded.f32",
+          "bytes": 9216000,
+          "sha256": "82cc06b2c0686dac69dc2ea05e2541f80dd67780f50256d02f54cae5195dcd84"
+        },
+        "decoded_samples_per_channel": 1152000,
+        "ebu_r128": {
+          "integrated_lufs": -26.6,
+          "range_lu": 0.2,
+          "true_peak_dbtp": -14.8
+        },
+        "ffmpeg_ebur128_log": "Integrated loudness:\n    I:         -26.6 LUFS\n    Threshold: -36.8 LUFS\n\n  Loudness range:\n    LRA:         0.2 LU\n    Threshold: -46.5 LUFS\n    LRA low:   -26.6 LUFS\n    LRA high:  -26.4 LUFS\n\n  True peak:\n    Peak:      -14.8 dBFS",
+        "aac_strict_decode_exit_code": 0,
+        "agrees_with_direct_decode": true,
+        "level_and_fade": {
+          "body_analysis_start_s": 2,
+          "body_analysis_end_exclusive_s": 22,
+          "whole_file_peak_dbfs": -14.8164,
+          "max_abs_adjacent_step_LR": [
+            0.014113,
+            0.014421
+          ],
+          "nonfinite_samples": 0,
+          "distinct_one_second_stereo_digests": 24,
+          "one_second_blocks": 24,
+          "body_10ms_windows_below_minus_60_dbfs_LR": [
+            0,
+            0
+          ],
+          "body_10ms_minimum_dbfs_LR": [
+            -34.089651,
+            -34.580159
+          ],
+          "body_level_windows": {
+            "10ms": {
+              "count": 2000,
+              "rms_dbfs": {
+                "minimum": -34.312355,
+                "p01": -33.017076,
+                "median": -28.834429,
+                "p99": -24.885038,
+                "maximum": -23.618426
+              },
+              "std_db": 1.753154
+            },
+            "100ms": {
+              "count": 200,
+              "rms_dbfs": {
+                "minimum": -30.421671,
+                "p01": -30.018057,
+                "median": -28.565348,
+                "p99": -27.21622,
+                "maximum": -26.86489
+              },
+              "std_db": 0.64493
+            },
+            "1000ms": {
+              "count": 20,
+              "rms_dbfs": {
+                "minimum": -28.863142,
+                "p01": -28.838639,
+                "median": -28.445974,
+                "p99": -28.142759,
+                "maximum": -28.116666
+              },
+              "std_db": 0.188953
+            },
+            "3000ms": {
+              "count": 6,
+              "rms_dbfs": {
+                "minimum": -28.567117,
+                "p01": -28.565962,
+                "median": -28.534208,
+                "p99": -28.366077,
+                "maximum": -28.359699
+              },
+              "std_db": 0.068936
+            },
+            "10000ms": {
+              "count": 2,
+              "rms_dbfs": {
+                "minimum": -28.510408,
+                "p01": -28.509885,
+                "median": -28.484255,
+                "p99": -28.458625,
+                "maximum": -28.458102
+              },
+              "std_db": 0.026153
+            }
+          },
+          "envelope_line": {
+            "peak_modulation_db": 0.246611,
+            "frequency_hz": 5.15,
+            "method": "Hann amplitude spectrum of 50 ms RMS in dB from 0.05 to 8 Hz"
+          },
+          "fade_in": {
+            "duration_s": 1.25,
+            "measured_from": "start",
+            "rms_10ms_vs_raised_cosine_correlation": 0.964282,
+            "smoothed_rms_sigma40ms_vs_raised_cosine": 0.99706,
+            "smoothed_50_percent_time_s": 0.625,
+            "edge_100ms_dbfs": -70.544595,
+            "sample_at_edge_abs_max": 3.022667982577332e-08
+          },
+          "fade_out": {
+            "duration_s": 1.75,
+            "measured_from": "end",
+            "rms_10ms_vs_raised_cosine_correlation": 0.938866,
+            "smoothed_rms_sigma40ms_vs_raised_cosine": 0.996689,
+            "smoothed_50_percent_time_s": 0.885,
+            "edge_100ms_dbfs": -76.190325,
+            "sample_at_edge_abs_max": 1.531222437733959e-07
+          }
+        },
+        "seams": {
+          "method": "Absolute sample delta at every 8 s picture join, 1024-sample AAC edge and 32768-sample synthesis hop. Comparison positions use a coprime 1021-sample stride. Neighbour level windows are 250 ms on either side.",
+          "picture_edges": {
+            "edges": 2,
+            "abs_step_l": {
+              "minimum": 0.004644,
+              "p01": 0.00465,
+              "median": 0.004964,
+              "p99": 0.005278,
+              "maximum": 0.005285
+            },
+            "abs_step_r": {
+              "minimum": 0.003525,
+              "p01": 0.003539,
+              "median": 0.00426,
+              "p99": 0.00498,
+              "maximum": 0.004995
+            },
+            "largest_step_dbfs": -45.539745
+          },
+          "aac_edges": {
+            "edges": 1124,
+            "abs_step_l": {
+              "minimum": 1e-06,
+              "p01": 1.3e-05,
+              "median": 0.001797,
+              "p99": 0.006891,
+              "maximum": 0.010888
+            },
+            "abs_step_r": {
+              "minimum": 1e-06,
+              "p01": 1.2e-05,
+              "median": 0.001749,
+              "p99": 0.00659,
+              "maximum": 0.010644
+            },
+            "largest_step_dbfs": -39.26123
+          },
+          "synthesis_edges": {
+            "edges": 35,
+            "abs_step_l": {
+              "minimum": 1e-06,
+              "p01": 8.2e-05,
+              "median": 0.001848,
+              "p99": 0.006828,
+              "maximum": 0.006907
+            },
+            "abs_step_r": {
+              "minimum": 2.3e-05,
+              "p01": 2.6e-05,
+              "median": 0.001335,
+              "p99": 0.006381,
+              "maximum": 0.006494
+            },
+            "largest_step_dbfs": -43.213593
+          },
+          "control": {
+            "edges": 1129,
+            "abs_step_l": {
+              "minimum": 0.0,
+              "p01": 6e-06,
+              "median": 0.00188,
+              "p99": 0.007179,
+              "maximum": 0.010454
+            },
+            "abs_step_r": {
+              "minimum": 0.0,
+              "p01": 8e-06,
+              "median": 0.001776,
+              "p99": 0.007252,
+              "maximum": 0.009732
+            },
+            "largest_step_dbfs": -39.614353
+          },
+          "absolute_250ms_level_difference_db_LR": [
+            {
+              "minimum": 0.195978,
+              "p01": 0.200819,
+              "median": 0.438007,
+              "p99": 0.675195,
+              "maximum": 0.680036
+            },
+            {
+              "minimum": 0.243857,
+              "p01": 0.247883,
+              "median": 0.445138,
+              "p99": 0.642393,
+              "maximum": 0.646419
+            }
+          ],
+          "worst_level_edge": [
+            8,
+            0.680036,
+            0.646419,
+            0.004644,
+            0.003525
+          ],
+          "worst_sample_edge": [
+            16,
+            0.195978,
+            0.243857,
+            0.005285,
+            0.004995
+          ],
+          "edge_fields": [
+            "second",
+            "delta_l_db",
+            "delta_r_db",
+            "step_l",
+            "step_r"
+          ],
+          "correlation_of_consecutive_8s_left_blocks": {
+            "minimum": -0.004009,
+            "p01": -0.003978,
+            "median": -0.002478,
+            "p99": -0.000978,
+            "maximum": -0.000947
+          }
+        },
+        "spectrum": {
+          "method": "Mean one-sided power from non-overlapping 1 s Hann spectra, 1 Hz bins. Evaluate local maxima 35 Hz to 14.5 kHz against a centered 17-bin median. Flag above 8 dB. Bin prominence does not establish audibility.",
+          "seconds_averaged": 20,
+          "narrow_lines": {
+            "L": {
+              "strongest_bin_hz": 3138,
+              "prominence_db": 3.15367,
+              "bins_over_8db": 0,
+              "top_five_hz_and_db": [
+                [
+                  3138,
+                  3.15367
+                ],
+                [
+                  13981,
+                  3.027767
+                ],
+                [
+                  382,
+                  3.010922
+                ],
+                [
+                  14290,
+                  2.978437
+                ],
+                [
+                  7284,
+                  2.955807
+                ]
+              ]
+            },
+            "R": {
+              "strongest_bin_hz": 5766,
+              "prominence_db": 3.533906,
+              "bins_over_8db": 0,
+              "top_five_hz_and_db": [
+                [
+                  5766,
+                  3.533906
+                ],
+                [
+                  382,
+                  3.507822
+                ],
+                [
+                  9580,
+                  3.41765
+                ],
+                [
+                  7737,
+                  3.263845
+                ],
+                [
+                  12972,
+                  3.139057
+                ]
+              ]
+            },
+            "mono": {
+              "strongest_bin_hz": 382,
+              "prominence_db": 3.370647,
+              "bins_over_8db": 0,
+              "top_five_hz_and_db": [
+                [
+                  382,
+                  3.370647
+                ],
+                [
+                  3138,
+                  3.156836
+                ],
+                [
+                  11530,
+                  3.132886
+                ],
+                [
+                  8894,
+                  3.001004
+                ],
+                [
+                  1448,
+                  2.970386
+                ]
+              ]
+            }
+          },
+          "shorter_blocks_at_least_16s": 1,
+          "strongest_local_block": {
+            "from_s": 2,
+            "to_s": 22,
+            "strongest_bin_hz": 382,
+            "prominence_db": 3.370647,
+            "bins_over_8db": 0,
+            "top_five_hz_and_db": [
+              [
+                382,
+                3.370647
+              ],
+              [
+                3138,
+                3.156836
+              ],
+              [
+                11530,
+                3.132886
+              ],
+              [
+                8894,
+                3.001004
+              ],
+              [
+                1448,
+                2.970386
+              ]
+            ]
+          },
+          "local_block_alerts_over_8db": 0,
+          "positive_control_only_in_memory": {
+            "tone_hz": 917,
+            "peak_dbfs": -46,
+            "detected": {
+              "strongest_bin_hz": 917,
+              "prominence_db": 17.906721,
+              "bins_over_8db": 1,
+              "top_five_hz_and_db": [
+                [
+                  917,
+                  17.906721
+                ],
+                [
+                  381,
+                  4.317795
+                ],
+                [
+                  8894,
+                  3.711623
+                ],
+                [
+                  5766,
+                  3.683604
+                ],
+                [
+                  12972,
+                  3.555375
+                ]
+              ]
+            }
+          },
+          "mono_octave_levels_dbfs": {
+            "31": -50.02434,
+            "62": -37.207786,
+            "125": -34.6861,
+            "250": -33.436028,
+            "500": -36.021519,
+            "1000": -39.685841,
+            "2000": -44.711122,
+            "4000": -51.493265,
+            "8000": -63.183148,
+            "16000": -80.922042
+          },
+          "motor_bands": [
+            {
+              "hz": [
+                45,
+                155
+              ],
+              "left_dbfs": -33.288619,
+              "right_dbfs": -33.252211,
+              "mono_dbfs": -33.276072,
+              "mono_minus_left_db": 0.012546,
+              "mono_minus_right_db": -0.023862,
+              "mono_minus_mean_channel_power_db": -0.005696,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -62.095423,
+              "control_minus_mean_channel_power_db": -28.825046,
+              "inverted_R_control_passed_retention": false
+            },
+            {
+              "hz": [
+                50,
+                70
+              ],
+              "left_dbfs": -38.752067,
+              "right_dbfs": -38.71447,
+              "mono_dbfs": -38.735746,
+              "mono_minus_left_db": 0.016321,
+              "mono_minus_right_db": -0.021276,
+              "mono_minus_mean_channel_power_db": -0.002518,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -71.101689,
+              "control_minus_mean_channel_power_db": -32.368461,
+              "inverted_R_control_passed_retention": false
+            },
+            {
+              "hz": [
+                105,
+                133
+              ],
+              "left_dbfs": -37.532768,
+              "right_dbfs": -37.530985,
+              "mono_dbfs": -37.536187,
+              "mono_minus_left_db": -0.003419,
+              "mono_minus_right_db": -0.005202,
+              "mono_minus_mean_channel_power_db": -0.00431,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -67.566672,
+              "control_minus_mean_channel_power_db": -30.034795,
+              "inverted_R_control_passed_retention": false
+            },
+            {
+              "hz": [
+                155,
+                202
+              ],
+              "left_dbfs": -38.341882,
+              "right_dbfs": -38.374829,
+              "mono_dbfs": -38.369717,
+              "mono_minus_left_db": -0.027835,
+              "mono_minus_right_db": 0.005113,
+              "mono_minus_mean_channel_power_db": -0.011392,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -64.175742,
+              "control_minus_mean_channel_power_db": -25.817417,
+              "inverted_R_control_passed_retention": false
+            },
+            {
+              "hz": [
+                211,
+                262
+              ],
+              "left_dbfs": -38.068503,
+              "right_dbfs": -38.057013,
+              "mono_dbfs": -38.076659,
+              "mono_minus_left_db": -0.008156,
+              "mono_minus_right_db": -0.019645,
+              "mono_minus_mean_channel_power_db": -0.013904,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -63.016082,
+              "control_minus_mean_channel_power_db": -24.953328,
+              "inverted_R_control_passed_retention": false
+            }
+          ],
+          "mono_test": "Arithmetic mean L+R divided by two. Pass when mono loses at most 1.5 dB against each channel. Compare with a deliberate polarity reversal of R using the identical gate on (L-R)/2. No control is written into either programme."
+        },
+        "repeat_screen": {
+          "method": "Autocorrelation of decoded mono averaged over groups of 32 samples. Relative overlap correction. Screening resolution is 1/1500 s.",
+          "minimum_lag_s": 0.1,
+          "maximum_lag_s": 10.0,
+          "maximum_absolute_correlation": 0.040222,
+          "at_lag_s": 7.104667,
+          "correlation_at_video_period": -0.013954
+        },
+        "stereo_correlation": 0.973384,
+        "method_limit": "Instrumental measurements of decoded AAC only. No human listening assessment. A line screen, waveform comparison and boundary tests cannot exclude all perceptual artifacts.",
+        "status": "pass"
+      },
+      "alignment": {
+        "file": {
+          "filename": "distant-fan-preview-24s.mp4",
+          "bytes": 12507149,
+          "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+        },
+        "decoded_pcm": {
+          "filename": "preview-decoded.f32",
+          "bytes": 9216000,
+          "sha256": "82cc06b2c0686dac69dc2ea05e2541f80dd67780f50256d02f54cae5195dcd84"
+        },
+        "source_f32le_sha256": "b16d80d725416d4ad5d52ff7a3c0fee1ca6533ded7db28f4666228ce57aa9490",
+        "samples_per_channel_compared": 1152000,
+        "zero_lag_correlation_LR": [
+          0.999949,
+          0.999949
+        ],
+        "source_to_residual_db_LR": [
+          39.818678,
+          39.840533
+        ],
+        "body_hop_correlation_LR": [
+          {
+            "minimum": 0.999945,
+            "p01": 0.999946,
+            "median": 0.999949,
+            "p99": 0.999956,
+            "maximum": 0.999956
+          },
+          {
+            "minimum": 0.999946,
+            "p01": 0.999947,
+            "median": 0.99995,
+            "p99": 0.999955,
+            "maximum": 0.999955
+          }
+        ],
+        "tested_full_body_blocks": 30,
+        "hop_samples": 32768,
+        "body_blocks_preferring_adjacent_offset": 0,
+        "method": "Regenerate the complete pre-AAC stereo waveform including fades. Compare every decoded sample on the exact timeline. In every complete non-fade synthesis hop, compare the dot product at zero lag with both one-sample alternatives. No time shifting or gain compensation.",
+        "status": "pass"
+      }
+    },
+    "master": {
+      "file": {
+        "filename": "distant-fan-60min.mp4",
+        "bytes": 1875756898,
+        "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+      },
+      "relative_path": "delivery/distant-fan-60min.mp4",
+      "media": {
+        "file": {
+          "filename": "distant-fan-60min.mp4",
+          "bytes": 1875756898,
+          "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+        },
+        "mux_duration_seconds": 3600,
+        "streams": {
+          "video": {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1920,
+            "height": 1080,
+            "coded_width": 1920,
+            "coded_height": 1080,
+            "closed_captions": 0,
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "16:9",
+            "pix_fmt": "yuv420p",
+            "level": 42,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1",
+            "time_base": "1/60000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 216000000,
+            "duration": "3600.000000",
+            "bit_rate": "3899770",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "216000",
+            "extradata_size": 51
+          },
+          "audio": {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 172800000,
+            "duration": "3600.000000",
+            "bit_rate": "256513",
+            "nb_frames": "168751",
+            "extradata_size": 5
+          }
+        },
+        "colors": {
+          "mp4_nclx_hex": "00010001000100",
+          "h264_vui": {
+            "video_full_range_flag": 0,
+            "colour_primaries": 1,
+            "transfer_characteristics": 1,
+            "matrix_coefficients": 1
+          },
+          "interpretation": "SDR BT.709 limited, 8-bit YUV 4:2:0"
+        },
+        "video_timeline": {
+          "time_base": "1/60000",
+          "packets": 216000,
+          "first_presentation_tick": 0,
+          "last_presentation_tick": 215999000,
+          "step": 1000,
+          "all_sorted_pts_exact": true,
+          "all_dts_regular": true,
+          "all_packet_durations_exact": true,
+          "keyframes": 1800,
+          "closed_keyframe_interval_frames": 120,
+          "eight_second_groups": 450,
+          "unique_compressed_cycle_digests": 1,
+          "first_compressed_cycle_sha256": "f934e32dc0832203d4e173cb3aaba98001875b8303894fdadd31b613555b7f53"
+        },
+        "audio_timeline": {
+          "time_base": "1/48000",
+          "packets_including_preroll": 168751,
+          "encoder_preroll": {
+            "pts": -1024,
+            "duration": 1024,
+            "flags": "KD_"
+          },
+          "all_packet_durations": 1024,
+          "regular_pts_and_dts": true,
+          "first_presented_tick": 0,
+          "last_presented_packet_tick": 172798976,
+          "exclusive_end_tick": 172800000
+        },
+        "audio_video_end_delta_seconds": 0,
+        "decode": {
+          "ffmpeg_status": 0,
+          "decoded_frames": 216000,
+          "decoded_frame_size_bytes": 3110400,
+          "decoded_bytes": 671846400000,
+          "decoded_time_base": "1/60",
+          "first_pts": 0,
+          "last_pts": 215999,
+          "all_decoded_pts_in_order": true,
+          "all_decoded_durations_ticks": 1,
+          "adjacent_matching_checksums": 0,
+          "unique_first_cycle_checksums": 480,
+          "all_framecrc_mismatches_to_first_cycle": 0,
+          "every_internal_wrap_checked": 449,
+          "framecrc_text_sha256": "934848e75d83cff175372337c4f61dbbe4cf3412536342573a5733ab6f169b58",
+          "method": "Strict full native-resolution decode, no fps conversion. FFmpeg framecrc on every 4:2:0 frame. The summary hash covers each hex checksum followed by LF in display order."
+        },
+        "file_unchanged_at_end_of_scan": true,
+        "status": "pass"
+      },
+      "audio": {
+        "file": {
+          "filename": "distant-fan-60min.mp4",
+          "bytes": 1875756898,
+          "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+        },
+        "decoded_pcm": {
+          "filename": "master-decoded.f32",
+          "bytes": 1382400000,
+          "sha256": "d8d3e8fc20f59c2c6c7eb9d0c7c4a1f9bc9c8c8f6afc07f2a2239e4ee6b8aef7"
+        },
+        "decoded_samples_per_channel": 172800000,
+        "ebu_r128": {
+          "integrated_lufs": -26.5,
+          "range_lu": 0.3,
+          "true_peak_dbtp": -13.2
+        },
+        "ffmpeg_ebur128_log": "Integrated loudness:\n    I:         -26.5 LUFS\n    Threshold: -36.5 LUFS\n\n  Loudness range:\n    LRA:         0.3 LU\n    Threshold: -46.5 LUFS\n    LRA low:   -26.6 LUFS\n    LRA high:  -26.3 LUFS\n\n  True peak:\n    Peak:      -13.2 dBFS",
+        "aac_strict_decode_exit_code": 0,
+        "agrees_with_direct_decode": true,
+        "level_and_fade": {
+          "body_analysis_start_s": 5,
+          "body_analysis_end_exclusive_s": 3591,
+          "whole_file_peak_dbfs": -13.173328,
+          "max_abs_adjacent_step_LR": [
+            0.017298,
+            0.018001
+          ],
+          "nonfinite_samples": 0,
+          "distinct_one_second_stereo_digests": 3600,
+          "one_second_blocks": 3600,
+          "body_10ms_windows_below_minus_60_dbfs_LR": [
+            0,
+            0
+          ],
+          "body_10ms_minimum_dbfs_LR": [
+            -37.006799,
+            -37.431281
+          ],
+          "body_level_windows": {
+            "10ms": {
+              "count": 358600,
+              "rms_dbfs": {
+                "minimum": -37.085674,
+                "p01": -32.948067,
+                "median": -28.828744,
+                "p99": -24.979502,
+                "maximum": -21.704895
+              },
+              "std_db": 1.727803
+            },
+            "100ms": {
+              "count": 35860,
+              "rms_dbfs": {
+                "minimum": -30.895961,
+                "p01": -29.959189,
+                "median": -28.56005,
+                "p99": -27.119369,
+                "maximum": -26.011679
+              },
+              "std_db": 0.615611
+            },
+            "1000ms": {
+              "count": 3586,
+              "rms_dbfs": {
+                "minimum": -29.135081,
+                "p01": -28.966751,
+                "median": -28.524082,
+                "p99": -28.056341,
+                "maximum": -27.743411
+              },
+              "std_db": 0.196826
+            },
+            "3000ms": {
+              "count": 1195,
+              "rms_dbfs": {
+                "minimum": -28.934525,
+                "p01": -28.765942,
+                "median": -28.518324,
+                "p99": -28.266543,
+                "maximum": -28.1412
+              },
+              "std_db": 0.112377
+            },
+            "10000ms": {
+              "count": 358,
+              "rms_dbfs": {
+                "minimum": -28.677227,
+                "p01": -28.653165,
+                "median": -28.511264,
+                "p99": -28.382203,
+                "maximum": -28.318747
+              },
+              "std_db": 0.060184
+            }
+          },
+          "envelope_line": {
+            "peak_modulation_db": 0.026572,
+            "frequency_hz": 2.899888,
+            "method": "Hann amplitude spectrum of 50 ms RMS in dB from 0.05 to 8 Hz"
+          },
+          "fade_in": {
+            "duration_s": 5.0,
+            "measured_from": "start",
+            "rms_10ms_vs_raised_cosine_correlation": 0.944568,
+            "smoothed_rms_sigma40ms_vs_raised_cosine": 0.994327,
+            "smoothed_50_percent_time_s": 2.535,
+            "edge_100ms_dbfs": -94.577576,
+            "sample_at_edge_abs_max": 9.08252104636631e-08
+          },
+          "fade_out": {
+            "duration_s": 9.0,
+            "measured_from": "end",
+            "rms_10ms_vs_raised_cosine_correlation": 0.942617,
+            "smoothed_rms_sigma40ms_vs_raised_cosine": 0.99547,
+            "smoothed_50_percent_time_s": 4.445,
+            "edge_100ms_dbfs": -105.275217,
+            "sample_at_edge_abs_max": 2.282170452616583e-09
+          }
+        },
+        "seams": {
+          "method": "Absolute sample delta at every 8 s picture join, 1024-sample AAC edge and 32768-sample synthesis hop. Comparison positions use a coprime 1021-sample stride. Neighbour level windows are 250 ms on either side.",
+          "picture_edges": {
+            "edges": 449,
+            "abs_step_l": {
+              "minimum": 1.4e-05,
+              "p01": 3.9e-05,
+              "median": 0.001864,
+              "p99": 0.007845,
+              "maximum": 0.009443
+            },
+            "abs_step_r": {
+              "minimum": 1e-06,
+              "p01": 2.9e-05,
+              "median": 0.001843,
+              "p99": 0.007085,
+              "maximum": 0.008231
+            },
+            "largest_step_dbfs": -40.497967
+          },
+          "aac_edges": {
+            "edges": 168749,
+            "abs_step_l": {
+              "minimum": 0.0,
+              "p01": 3.4e-05,
+              "median": 0.00192,
+              "p99": 0.007398,
+              "maximum": 0.014378
+            },
+            "abs_step_r": {
+              "minimum": 0.0,
+              "p01": 3.5e-05,
+              "median": 0.001924,
+              "p99": 0.007386,
+              "maximum": 0.012917
+            },
+            "largest_step_dbfs": -36.845963
+          },
+          "synthesis_edges": {
+            "edges": 5273,
+            "abs_step_l": {
+              "minimum": 0.0,
+              "p01": 2.6e-05,
+              "median": 0.001977,
+              "p99": 0.007282,
+              "maximum": 0.012177
+            },
+            "abs_step_r": {
+              "minimum": 0.0,
+              "p01": 3.2e-05,
+              "median": 0.001952,
+              "p99": 0.007552,
+              "maximum": 0.01122
+            },
+            "largest_step_dbfs": -38.289062
+          },
+          "control": {
+            "edges": 169246,
+            "abs_step_l": {
+              "minimum": 0.0,
+              "p01": 3.5e-05,
+              "median": 0.001942,
+              "p99": 0.007418,
+              "maximum": 0.014501
+            },
+            "abs_step_r": {
+              "minimum": 0.0,
+              "p01": 3.4e-05,
+              "median": 0.001938,
+              "p99": 0.007396,
+              "maximum": 0.013579
+            },
+            "largest_step_dbfs": -36.771957
+          },
+          "absolute_250ms_level_difference_db_LR": [
+            {
+              "minimum": 0.001291,
+              "p01": 0.005707,
+              "median": 0.379012,
+              "p99": 1.461675,
+              "maximum": 1.858414
+            },
+            {
+              "minimum": 0.001596,
+              "p01": 0.005697,
+              "median": 0.376109,
+              "p99": 1.483913,
+              "maximum": 1.823425
+            }
+          ],
+          "worst_level_edge": [
+            1808,
+            1.858414,
+            1.755618,
+            0.001422,
+            0.003599
+          ],
+          "worst_sample_edge": [
+            1336,
+            0.348165,
+            0.489845,
+            0.009443,
+            0.008231
+          ],
+          "edge_fields": [
+            "second",
+            "delta_l_db",
+            "delta_r_db",
+            "step_l",
+            "step_r"
+          ],
+          "correlation_of_consecutive_8s_left_blocks": {
+            "minimum": -0.033005,
+            "p01": -0.02531,
+            "median": -0.000803,
+            "p99": 0.02839,
+            "maximum": 0.031459
+          }
+        },
+        "spectrum": {
+          "method": "Mean one-sided power from non-overlapping 1 s Hann spectra, 1 Hz bins. Evaluate local maxima 35 Hz to 14.5 kHz against a centered 17-bin median. Flag above 8 dB. Bin prominence does not establish audibility.",
+          "seconds_averaged": 3586,
+          "narrow_lines": {
+            "L": {
+              "strongest_bin_hz": 61,
+              "prominence_db": 1.184863,
+              "bins_over_8db": 0,
+              "top_five_hz_and_db": [
+                [
+                  61,
+                  1.184863
+                ],
+                [
+                  118,
+                  0.511923
+                ],
+                [
+                  3937,
+                  0.282486
+                ],
+                [
+                  2623,
+                  0.241842
+                ],
+                [
+                  11358,
+                  0.238268
+                ]
+              ]
+            },
+            "R": {
+              "strongest_bin_hz": 61,
+              "prominence_db": 1.192121,
+              "bins_over_8db": 0,
+              "top_five_hz_and_db": [
+                [
+                  61,
+                  1.192121
+                ],
+                [
+                  118,
+                  0.514385
+                ],
+                [
+                  3937,
+                  0.259749
+                ],
+                [
+                  10941,
+                  0.255341
+                ],
+                [
+                  8610,
+                  0.243673
+                ]
+              ]
+            },
+            "mono": {
+              "strongest_bin_hz": 61,
+              "prominence_db": 1.188828,
+              "bins_over_8db": 0,
+              "top_five_hz_and_db": [
+                [
+                  61,
+                  1.188828
+                ],
+                [
+                  118,
+                  0.513509
+                ],
+                [
+                  3937,
+                  0.302919
+                ],
+                [
+                  13168,
+                  0.247444
+                ],
+                [
+                  1967,
+                  0.246315
+                ]
+              ]
+            }
+          },
+          "shorter_blocks_at_least_16s": 149,
+          "strongest_local_block": {
+            "from_s": 869,
+            "to_s": 893,
+            "strongest_bin_hz": 3950,
+            "prominence_db": 4.981529,
+            "bins_over_8db": 0,
+            "top_five_hz_and_db": [
+              [
+                3950,
+                4.981529
+              ],
+              [
+                2154,
+                3.064269
+              ],
+              [
+                7548,
+                3.05872
+              ],
+              [
+                5357,
+                2.999174
+              ],
+              [
+                5397,
+                2.89592
+              ]
+            ]
+          },
+          "local_block_alerts_over_8db": 0,
+          "positive_control_only_in_memory": {
+            "tone_hz": 917,
+            "peak_dbfs": -46,
+            "detected": {
+              "strongest_bin_hz": 917,
+              "prominence_db": 17.994537,
+              "bins_over_8db": 1,
+              "top_five_hz_and_db": [
+                [
+                  917,
+                  17.994537
+                ],
+                [
+                  5219,
+                  4.003397
+                ],
+                [
+                  2999,
+                  3.944828
+                ],
+                [
+                  11530,
+                  3.488774
+                ],
+                [
+                  124,
+                  3.478758
+                ]
+              ]
+            }
+          },
+          "mono_octave_levels_dbfs": {
+            "31": -50.128058,
+            "62": -37.390109,
+            "125": -34.470791,
+            "250": -33.563485,
+            "500": -35.977483,
+            "1000": -39.725119,
+            "2000": -44.681947,
+            "4000": -51.509429,
+            "8000": -63.13775,
+            "16000": -80.664982
+          },
+          "motor_bands": [
+            {
+              "hz": [
+                45,
+                155
+              ],
+              "left_dbfs": -33.252012,
+              "right_dbfs": -33.252445,
+              "mono_dbfs": -33.258036,
+              "mono_minus_left_db": -0.006024,
+              "mono_minus_right_db": -0.005591,
+              "mono_minus_mean_channel_power_db": -0.005808,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -61.992988,
+              "control_minus_mean_channel_power_db": -28.740759,
+              "inverted_R_control_passed_retention": false
+            },
+            {
+              "hz": [
+                50,
+                70
+              ],
+              "left_dbfs": -39.020174,
+              "right_dbfs": -39.019698,
+              "mono_dbfs": -39.022986,
+              "mono_minus_left_db": -0.002812,
+              "mono_minus_right_db": -0.003288,
+              "mono_minus_mean_channel_power_db": -0.00305,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -70.55627,
+              "control_minus_mean_channel_power_db": -31.536334,
+              "inverted_R_control_passed_retention": false
+            },
+            {
+              "hz": [
+                105,
+                133
+              ],
+              "left_dbfs": -37.274332,
+              "right_dbfs": -37.276856,
+              "mono_dbfs": -37.27991,
+              "mono_minus_left_db": -0.005577,
+              "mono_minus_right_db": -0.003054,
+              "mono_minus_mean_channel_power_db": -0.004316,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -67.305097,
+              "control_minus_mean_channel_power_db": -30.029503,
+              "inverted_R_control_passed_retention": false
+            },
+            {
+              "hz": [
+                155,
+                202
+              ],
+              "left_dbfs": -38.12265,
+              "right_dbfs": -38.122581,
+              "mono_dbfs": -38.133583,
+              "mono_minus_left_db": -0.010933,
+              "mono_minus_right_db": -0.011002,
+              "mono_minus_mean_channel_power_db": -0.010967,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -64.104962,
+              "control_minus_mean_channel_power_db": -25.982347,
+              "inverted_R_control_passed_retention": false
+            },
+            {
+              "hz": [
+                211,
+                262
+              ],
+              "left_dbfs": -38.233304,
+              "right_dbfs": -38.234351,
+              "mono_dbfs": -38.248794,
+              "mono_minus_left_db": -0.015489,
+              "mono_minus_right_db": -0.014443,
+              "mono_minus_mean_channel_power_db": -0.014966,
+              "retention_pass": true,
+              "inverted_R_control_mono_dbfs": -62.868072,
+              "control_minus_mean_channel_power_db": -24.634244,
+              "inverted_R_control_passed_retention": false
+            }
+          ],
+          "mono_test": "Arithmetic mean L+R divided by two. Pass when mono loses at most 1.5 dB against each channel. Compare with a deliberate polarity reversal of R using the identical gate on (L-R)/2. No control is written into either programme."
+        },
+        "repeat_screen": {
+          "method": "Autocorrelation of decoded mono averaged over groups of 32 samples. Relative overlap correction. Screening resolution is 1/1500 s.",
+          "minimum_lag_s": 0.1,
+          "maximum_lag_s": 180.0,
+          "maximum_absolute_correlation": 0.003147,
+          "at_lag_s": 97.803333,
+          "correlation_at_video_period": -0.000348
+        },
+        "stereo_correlation": 0.973226,
+        "method_limit": "Instrumental measurements of decoded AAC only. No human listening assessment. A line screen, waveform comparison and boundary tests cannot exclude all perceptual artifacts.",
+        "status": "pass"
+      },
+      "alignment": {
+        "file": {
+          "filename": "distant-fan-60min.mp4",
+          "bytes": 1875756898,
+          "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+        },
+        "decoded_pcm": {
+          "filename": "master-decoded.f32",
+          "bytes": 1382400000,
+          "sha256": "d8d3e8fc20f59c2c6c7eb9d0c7c4a1f9bc9c8c8f6afc07f2a2239e4ee6b8aef7"
+        },
+        "source_f32le_sha256": "ba50c9613b8815c8d09a44e15c5be00293bece8766edcd4a8e0067225f394e11",
+        "samples_per_channel_compared": 172800000,
+        "zero_lag_correlation_LR": [
+          0.99994,
+          0.999941
+        ],
+        "source_to_residual_db_LR": [
+          39.174048,
+          39.178998
+        ],
+        "body_hop_correlation_LR": [
+          {
+            "minimum": 0.999897,
+            "p01": 0.999915,
+            "median": 0.999944,
+            "p99": 0.999955,
+            "maximum": 0.999958
+          },
+          {
+            "minimum": 0.999869,
+            "p01": 0.999914,
+            "median": 0.999944,
+            "p99": 0.999955,
+            "maximum": 0.999959
+          }
+        ],
+        "tested_full_body_blocks": 5252,
+        "hop_samples": 32768,
+        "body_blocks_preferring_adjacent_offset": 0,
+        "method": "Regenerate the complete pre-AAC stereo waveform including fades. Compare every decoded sample on the exact timeline. In every complete non-fade synthesis hop, compare the dot product at zero lag with both one-sample alternatives. No time shifting or gain compensation.",
+        "status": "pass"
+      }
+    }
+  },
+  "footage": {
+    "checked_utc_date": "2026-12-18",
+    "sources": [
+      {
+        "id": 30243431,
+        "selected": true,
+        "title": "Rustic Wooden Ceiling Fan in Motion",
+        "by": "Sergei Starostin",
+        "published": "2025-01-15",
+        "listing": "https://www.pexels.com/video/rustic-wooden-ceiling-fan-in-motion-30243431/",
+        "download": "https://www.pexels.com/download/video/30243431/",
+        "effective_url": "https://videos.pexels.com/video-files/30243431/12966130_3840_2160_30fps.mp4",
+        "listing_seconds": 39,
+        "listing_fps": 29.97,
+        "required_sha256": "e321f73f336f2f7c4e9c7b1d470562e167078d32b3ad55cbf4ce349f80df76c9",
+        "decision": "The early wide shot keeps the shaft, timber and moving blades in view. Exclude the later push-in. The cool shadows and warm wood remain visible after grading.",
+        "file": {
+          "filename": "30243431.mp4",
+          "bytes": 119413804,
+          "sha256": "e321f73f336f2f7c4e9c7b1d470562e167078d32b3ad55cbf4ce349f80df76c9"
+        },
+        "probe": {
+          "width": 3840,
+          "height": 2160,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30000/1001",
+          "avg_frame_rate": "30000/1001",
+          "duration": "39.572867",
+          "duration_ts": 1187186,
+          "time_base": "1/30000",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "video_packet_count": 1186,
+          "unique_sorted_pts": 1186,
+          "fixed_duration_ticks": 1001,
+          "all_presentation_times_regular": true,
+          "has_audio": false
+        }
+      },
+      {
+        "id": 36989627,
+        "selected": false,
+        "title": "Moody Indoor View of Window with Blowing Curtain",
+        "by": "Kadir Altıntaş",
+        "published": "2026-04-08",
+        "listing": "https://www.pexels.com/video/moody-indoor-view-of-window-with-blowing-curtain-36989627/",
+        "download": "https://www.pexels.com/download/video/36989627/",
+        "effective_url": "https://videos.pexels.com/video-files/36989627/15669850_3840_2160_25fps.mp4",
+        "listing_seconds": 21,
+        "listing_fps": 25,
+        "required_sha256": "78070bb96a9b0731e21c2e1ec8ef1cd7a3721773f1da4e8fbff18f0a9cf954fc",
+        "decision": "Screened as an alternative. Window and kitchen details attracted attention while the fan footage retained smooth blade motion. No curtain footage enters either edit.",
+        "file": {
+          "filename": "36989627.mp4",
+          "bytes": 75675066,
+          "sha256": "78070bb96a9b0731e21c2e1ec8ef1cd7a3721773f1da4e8fbff18f0a9cf954fc"
+        },
+        "probe": {
+          "width": 3840,
+          "height": 2160,
+          "codec_name": "h264",
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "25/1",
+          "avg_frame_rate": "25/1",
+          "duration": "21.120000",
+          "duration_ts": 270336,
+          "time_base": "1/12800",
+          "color_range": null,
+          "color_space": null,
+          "color_transfer": null,
+          "color_primaries": null,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "video_packet_count": 528,
+          "unique_sorted_pts": 528,
+          "fixed_duration_ticks": 512,
+          "all_presentation_times_regular": true,
+          "has_audio": false
+        }
+      }
+    ],
+    "license_name": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "terms_url": "https://www.pexels.com/terms-of-service/",
+    "terms_version_seen": "2026-10-20",
+    "sections": [
+      5,
+      6
+    ],
+    "use": "Edited audiovisual work combining retimed, registered recorded picture with a new hour-long synthesized stereo sound design. Attribution retained. No standalone stock in the handoff package.",
+    "source_limit": "Publisher listing, CDN file, checksum and presentation timestamps establish the supplied media. Camera originals and sensor timing were unavailable. No assertion about acquisition cadence or physical rotation.",
+    "credit": "Footage by Sergei Starostin via Pexels, clip 30243431. Original stereo sound design and edit for The Distant Fan."
+  },
+  "motion": {
+    "files": {
+      "source": {
+        "filename": "30243431.mp4",
+        "bytes": 119413804,
+        "sha256": "e321f73f336f2f7c4e9c7b1d470562e167078d32b3ad55cbf4ce349f80df76c9"
+      },
+      "preview": {
+        "filename": "distant-fan-preview-24s.mp4",
+        "bytes": 12507149,
+        "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+      },
+      "master": {
+        "filename": "distant-fan-60min.mp4",
+        "bytes": 1875756898,
+        "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+      }
+    },
+    "comparison": {
+      "source": "First 300 decoded native file frames, 0 through 9.9766 seconds, including all frames contributing to the edit.",
+      "mux": "Frames 600 through 1199, [10,20) s including the wrap at 16 s and the forward overlap through about 18.56 s.",
+      "matching_masters": "All 600 downscaled luma planes are byte identical for preview and master. The digest covers their 640 × 360 limited-range Y planes in order.",
+      "downscaled_Y_sha256": "bf21b63f873ac5710af6b6ce353d23ff6be4a6d3601f103d17fbee50a8770b94",
+      "method": "At 640 × 360 sample 360 directions and 18 radii across an ellipse with axis ratio 0.46 and major axis tilted 0.31 radians. Use radii 115 through 202 pixels for the outer blade. Subtract the temporal median at each angle and normalize by temporal deviation with a floor of two codes. Unwrap the phase of the third angular Fourier harmonic and divide by three. Compute temporal power per sampled position using a Hann window. Per-step changes are at each file’s native cadence.",
+      "limits": "The phase tracks appearance in sampled film. It cannot identify sensor frame rate, physical RPM, shutter, direction before sampling, or undo aliasing. Radial angles are approximate under perspective. The near-hub ring includes hardware and almost uniform surfaces. Some near-hub proxy steps go backwards in both files, so that ring is unsuitable for tracking the moving blade. Reported separately for sensitivity. No claim of flicker safety.",
+      "source_phase_mapping": "At each output sample, apply the actual temporal exposure and overlap weights to the threefold source phase, then subtract a constant median offset from the difference to the output proxy.",
+      "source_to_edit_absolute_phase_error_degrees": {
+        "minimum": 0.002209,
+        "p01": 0.007644,
+        "median": 1.321566,
+        "p99": 4.239598,
+        "maximum": 4.346457
+      }
+    },
+    "source": {
+      "frame_count": 300,
+      "tested_step_count": 299,
+      "nominal_fps": 29.97002997002997,
+      "from_seconds": 0,
+      "center_xy": [
+        349,
+        186
+      ],
+      "degrees_per_sample_proxy": {
+        "minimum": 3.463867,
+        "p01": 3.926288,
+        "median": 5.62867,
+        "p99": 7.503689,
+        "maximum": 7.835781
+      },
+      "nonpositive_outer_steps": 0,
+      "apparent_degrees_traversed": 1666.127069,
+      "apparent_blade_pass_hz": 1.391691,
+      "dominant_temporal_bin_hz": 1.398601,
+      "temporal_luma_energy": {
+        "5.0hz_up_pct": 11.953919,
+        "8.0hz_up_pct": 4.707732,
+        "12.0hz_up_pct": 1.451127
+      },
+      "blade_Y": {
+        "minimum": 17.0,
+        "p01": 18.0,
+        "median": 37.0,
+        "p99": 78.0,
+        "maximum": 100.0
+      },
+      "blade_mean_Y": {
+        "minimum": 37.655094,
+        "p01": 37.861358,
+        "median": 40.769831,
+        "p99": 45.241432,
+        "maximum": 45.405247
+      },
+      "absolute_mean_blade_Y_step": {
+        "minimum": 0.000156,
+        "p01": 0.008304,
+        "median": 0.248764,
+        "p99": 0.651708,
+        "maximum": 0.687035
+      },
+      "whole_frame_mean_Y": {
+        "minimum": 42.793003,
+        "p01": 42.909481,
+        "median": 44.644614,
+        "p99": 46.752514,
+        "maximum": 47.04434
+      },
+      "absolute_whole_frame_mean_Y_step": {
+        "minimum": 0.002391,
+        "p01": 0.002942,
+        "median": 0.193841,
+        "p99": 0.481433,
+        "maximum": 0.55697
+      },
+      "blade_mean_absolute_pixel_delta": {
+        "minimum": 2.927932,
+        "p01": 3.022324,
+        "median": 3.691512,
+        "p99": 4.435389,
+        "maximum": 4.6625
+      },
+      "blade_pixel_delta_p95_per_frame": {
+        "minimum": 16.0,
+        "p01": 18.98,
+        "median": 23.0,
+        "p99": 28.0,
+        "maximum": 28.0
+      },
+      "sensitivity_by_ring": {
+        "100-155": {
+          "negative_or_zero_steps": 0,
+          "degrees_per_frame": {
+            "minimum": 2.426485,
+            "p01": 3.060317,
+            "median": 5.615635,
+            "p99": 8.40281,
+            "maximum": 8.655157
+          }
+        },
+        "108-189": {
+          "negative_or_zero_steps": 0,
+          "degrees_per_frame": {
+            "minimum": 3.148998,
+            "p01": 3.893612,
+            "median": 5.644764,
+            "p99": 7.591661,
+            "maximum": 7.842375
+          }
+        },
+        "115-202": {
+          "negative_or_zero_steps": 0,
+          "degrees_per_frame": {
+            "minimum": 3.463867,
+            "p01": 3.926288,
+            "median": 5.62867,
+            "p99": 7.503689,
+            "maximum": 7.835781
+          }
+        },
+        "64-210": {
+          "negative_or_zero_steps": 0,
+          "degrees_per_frame": {
+            "minimum": 2.303001,
+            "p01": 2.792444,
+            "median": 5.892111,
+            "p99": 7.840557,
+            "maximum": 8.286314
+          }
+        },
+        "55-85": {
+          "negative_or_zero_steps": 33,
+          "degrees_per_frame": {
+            "minimum": -12.188796,
+            "p01": -5.933872,
+            "median": 6.145382,
+            "p99": 11.481472,
+            "maximum": 14.967963
+          }
+        }
+      }
+    },
+    "export": {
+      "frame_count": 600,
+      "tested_step_count": 599,
+      "nominal_fps": 60,
+      "from_seconds": 10,
+      "center_xy": [
+        355,
+        192
+      ],
+      "degrees_per_sample_proxy": {
+        "minimum": 0.827729,
+        "p01": 1.006678,
+        "median": 1.519686,
+        "p99": 1.897869,
+        "maximum": 1.963028
+      },
+      "nonpositive_outer_steps": 0,
+      "apparent_degrees_traversed": 897.631467,
+      "apparent_blade_pass_hz": 0.749275,
+      "dominant_temporal_bin_hz": 0.8,
+      "temporal_luma_energy": {
+        "5.0hz_up_pct": 0.250196,
+        "8.0hz_up_pct": 0.112347,
+        "12.0hz_up_pct": 0.083439
+      },
+      "blade_Y": {
+        "minimum": 18.0,
+        "p01": 19.0,
+        "median": 32.0,
+        "p99": 54.0,
+        "maximum": 65.0
+      },
+      "blade_mean_Y": {
+        "minimum": 31.972069,
+        "p01": 32.024631,
+        "median": 33.435648,
+        "p99": 34.895548,
+        "maximum": 34.941975
+      },
+      "absolute_mean_blade_Y_step": {
+        "minimum": 0.000309,
+        "p01": 0.000927,
+        "median": 0.050926,
+        "p99": 0.139774,
+        "maximum": 0.157097
+      },
+      "whole_frame_mean_Y": {
+        "minimum": 32.652383,
+        "p01": 32.70139,
+        "median": 33.609099,
+        "p99": 34.406762,
+        "maximum": 34.445977
+      },
+      "absolute_whole_frame_mean_Y_step": {
+        "minimum": 3.9e-05,
+        "p01": 0.001135,
+        "median": 0.024839,
+        "p99": 0.105142,
+        "maximum": 0.123034
+      },
+      "blade_mean_absolute_pixel_delta": {
+        "minimum": 0.406173,
+        "p01": 0.425127,
+        "median": 0.503549,
+        "p99": 0.609725,
+        "maximum": 0.75679
+      },
+      "blade_pixel_delta_p95_per_frame": {
+        "minimum": 2.0,
+        "p01": 2.0,
+        "median": 2.0,
+        "p99": 3.0,
+        "maximum": 3.0
+      },
+      "sensitivity_by_ring": {
+        "100-155": {
+          "negative_or_zero_steps": 0,
+          "degrees_per_frame": {
+            "minimum": 0.200688,
+            "p01": 0.314893,
+            "median": 1.578468,
+            "p99": 2.108385,
+            "maximum": 2.1933
+          }
+        },
+        "108-189": {
+          "negative_or_zero_steps": 0,
+          "degrees_per_frame": {
+            "minimum": 0.709265,
+            "p01": 0.911369,
+            "median": 1.52223,
+            "p99": 1.927806,
+            "maximum": 1.984961
+          }
+        },
+        "115-202": {
+          "negative_or_zero_steps": 0,
+          "degrees_per_frame": {
+            "minimum": 0.827729,
+            "p01": 1.006678,
+            "median": 1.519686,
+            "p99": 1.897869,
+            "maximum": 1.963028
+          }
+        },
+        "64-210": {
+          "negative_or_zero_steps": 0,
+          "degrees_per_frame": {
+            "minimum": 0.343623,
+            "p01": 0.503346,
+            "median": 1.627547,
+            "p99": 1.990991,
+            "maximum": 2.043638
+          }
+        },
+        "55-85": {
+          "negative_or_zero_steps": 54,
+          "degrees_per_frame": {
+            "minimum": -1.210215,
+            "p01": -0.979503,
+            "median": 1.886235,
+            "p99": 3.673458,
+            "maximum": 3.734767
+          }
+        }
+      },
+      "wrap": {
+        "seconds": 16,
+        "before_after_frames": [
+          959,
+          960
+        ],
+        "phase_step_degrees_proxy": 1.24554,
+        "mean_absolute_blade_pixel_delta": 0.634259,
+        "p95_absolute_blade_pixel_delta": 2.0,
+        "absolute_mean_blade_Y_step": 0.04784,
+        "absolute_whole_frame_mean_Y_step": 0.05582,
+        "ratio_vs_median_blade_delta": 1.259577,
+        "phase_steps_5_before_through_5_after": [
+          1.295366,
+          1.195597,
+          1.25502,
+          1.216498,
+          1.240135,
+          1.24554,
+          1.363651,
+          1.368657,
+          1.338586,
+          1.360727,
+          1.43148
+        ],
+        "blade_deltas_5_before_through_5_after": [
+          0.479012,
+          0.4625,
+          0.460185,
+          0.495679,
+          0.454938,
+          0.634259,
+          0.502469,
+          0.466204,
+          0.449537,
+          0.48179,
+          0.417901
+        ]
+      }
+    },
+    "status": "pass"
+  },
+  "gray_control": {
+    "files": {
+      "preview": {
+        "filename": "distant-fan-preview-24s.mp4",
+        "bytes": 12507149,
+        "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+      },
+      "master": {
+        "filename": "distant-fan-60min.mp4",
+        "bytes": 1875756898,
+        "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+      }
+    },
+    "color_path": "Input and output are limited-range YUV. Resizing specifies TV in and TV out. Grade in YUV code space. No full-to-limited or limited-to-full production conversion. Headers expressly describe BT.709 limited.",
+    "test": "As a further control, feed a legal YUV420p grayscale step chart after the creative grade into the same encoder and master metadata path. Decode 12 frames. Test inside each patch and require the median to be within one code of the input. This test does not bypass the separate header inspection of both deliverables.",
+    "mux_headers": {
+      "preview": {
+        "mp4_nclx_hex": "00010001000100",
+        "h264_vui": {
+          "video_full_range_flag": 0,
+          "colour_primaries": 1,
+          "transfer_characteristics": 1,
+          "matrix_coefficients": 1
+        },
+        "interpretation": "SDR BT.709 limited, 8-bit YUV 4:2:0"
+      },
+      "master": {
+        "mp4_nclx_hex": "00010001000100",
+        "h264_vui": {
+          "video_full_range_flag": 0,
+          "colour_primaries": 1,
+          "transfer_characteristics": 1,
+          "matrix_coefficients": 1
+        },
+        "interpretation": "SDR BT.709 limited, 8-bit YUV 4:2:0"
+      }
+    },
+    "plate_headers": {
+      "mp4_nclx_hex": "00010001000100",
+      "h264_vui": {
+        "video_full_range_flag": 0,
+        "colour_primaries": 1,
+        "transfer_characteristics": 1,
+        "matrix_coefficients": 1
+      },
+      "interpretation": "SDR BT.709 limited, 8-bit YUV 4:2:0"
+    },
+    "plate_manifest": {
+      "filename": "gray-reference-mux.mp4",
+      "bytes": 2955,
+      "sha256": "f20e81b9ef95233518deda0a6e7a1794c2848acde61bb348d543a18bb6172cbc"
+    },
+    "measurements": [
+      {
+        "input_y": 16,
+        "output_median": 16.0,
+        "output_min": 16,
+        "output_max": 16
+      },
+      {
+        "input_y": 20,
+        "output_median": 20.0,
+        "output_min": 20,
+        "output_max": 20
+      },
+      {
+        "input_y": 24,
+        "output_median": 24.0,
+        "output_min": 24,
+        "output_max": 24
+      },
+      {
+        "input_y": 32,
+        "output_median": 32.0,
+        "output_min": 32,
+        "output_max": 32
+      },
+      {
+        "input_y": 48,
+        "output_median": 48.0,
+        "output_min": 48,
+        "output_max": 48
+      },
+      {
+        "input_y": 64,
+        "output_median": 64.0,
+        "output_min": 64,
+        "output_max": 64
+      },
+      {
+        "input_y": 96,
+        "output_median": 96.0,
+        "output_min": 96,
+        "output_max": 96
+      },
+      {
+        "input_y": 128,
+        "output_median": 128.0,
+        "output_min": 128,
+        "output_max": 128
+      },
+      {
+        "input_y": 160,
+        "output_median": 160.0,
+        "output_min": 160,
+        "output_max": 160
+      },
+      {
+        "input_y": 200,
+        "output_median": 200.0,
+        "output_min": 200,
+        "output_max": 200
+      },
+      {
+        "input_y": 220,
+        "output_median": 220.0,
+        "output_min": 220,
+        "output_max": 220
+      },
+      {
+        "input_y": 235,
+        "output_median": 235.0,
+        "output_min": 235,
+        "output_max": 235
+      }
+    ],
+    "minimum_and_maximum_chroma": [
+      128,
+      128
+    ],
+    "status": "pass"
+  },
+  "fresh_rebuild": {
+    "method": "Fresh render in temporary staging using copies of the kit scripts, the same installed tools and a read-only link to the checked Pexels input. No intermediate picture or audio cache reused.",
+    "scripts": [
+      {
+        "filename": "register.py",
+        "bytes": 3292,
+        "sha256": "8be1c8a68aa1e0498ff5df520659e2a06a95254564ec7d26b105b18a3a96a2d7",
+        "path": "visual/register.py"
+      },
+      {
+        "filename": "work.py",
+        "bytes": 6437,
+        "sha256": "3c4d9bf7e052306ce2e3d04ad7596aa49d29831986e26a9c0dcf142f2f2a4260",
+        "path": "visual/work.py"
+      },
+      {
+        "filename": "air.py",
+        "bytes": 3071,
+        "sha256": "fcd40f33aae24ff39545fd741fa5ae20dc567b2e88e2d9568dee49bd965ef021",
+        "path": "audio/air.py"
+      },
+      {
+        "filename": "align_audio.py",
+        "bytes": 2674,
+        "sha256": "f34c3b9aba3723c200ce5137733e1250fc3c6ba86ff24e93c27a6a3bca8907a3",
+        "path": "delivery/align_audio.py"
+      },
+      {
+        "filename": "assemble.py",
+        "bytes": 2505,
+        "sha256": "f5313bed4066e2eea95a6d55e2bfe0dd36fa70239480840ecb8810985cd1b1ab",
+        "path": "delivery/assemble.py"
+      },
+      {
+        "filename": "extract_audio.py",
+        "bytes": 1495,
+        "sha256": "03b6192cf0cc474cefa6861e1b4ca400d47c1a48e87350e384ca7123f334006d",
+        "path": "delivery/extract_audio.py"
+      },
+      {
+        "filename": "gray_check.py",
+        "bytes": 2635,
+        "sha256": "362f9dc5513b1c0d4b91226364839708fd6575f6d04312c866209d4b2e67220c",
+        "path": "delivery/gray_check.py"
+      },
+      {
+        "filename": "inspect_audio.py",
+        "bytes": 10608,
+        "sha256": "58d004555bf867550b244ec48292eccf6383cdd9dbf3ab8a8be2f48eb6bfcf48",
+        "path": "delivery/inspect_audio.py"
+      },
+      {
+        "filename": "inspect_media.py",
+        "bytes": 7186,
+        "sha256": "9f7eb910d46258d473caa8d2c34771764a21981296c8ba3a3e1ab4c3225fef3e",
+        "path": "delivery/inspect_media.py"
+      },
+      {
+        "filename": "inspect_picture.py",
+        "bytes": 6703,
+        "sha256": "520a4a47884c8e6cf6d5ec7a584ceb1b7d1223bc59dc0b08cce03f2c75e75913",
+        "path": "delivery/inspect_picture.py"
+      },
+      {
+        "filename": "provenance.py",
+        "bytes": 3687,
+        "sha256": "adeac7b2178ca58e4bf0049fb99cfb7becd2af2f4bbc7c4db472abe6e5e94391",
+        "path": "delivery/provenance.py"
+      },
+      {
+        "filename": "rebuild.py",
+        "bytes": 1955,
+        "sha256": "29f60d0d4c6cbb29325cf10cc431eaf0ebcba08d4effd2c90c1cf8675d8c7940",
+        "path": "delivery/rebuild.py"
+      },
+      {
+        "filename": "review_cut.py",
+        "bytes": 4520,
+        "sha256": "2b13a2ccbffffdb696c3785a962914b4b2ad64e01768ed18c678282a92ecfe82",
+        "path": "delivery/review_cut.py"
+      }
+    ],
+    "results": [
+      {
+        "original": {
+          "filename": "distant-fan-preview-24s.mp4",
+          "bytes": 12507149,
+          "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+        },
+        "fresh": {
+          "filename": "distant-fan-preview-24s.mp4",
+          "bytes": 12507149,
+          "sha256": "d3f4649467aa9512c009af01d66c65173b10e3d7bfcb35ffa68bfb4ca7bfdade"
+        },
+        "byte_identity_verified_by_sha256_and_length": true
+      },
+      {
+        "original": {
+          "filename": "distant-fan-60min.mp4",
+          "bytes": 1875756898,
+          "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+        },
+        "fresh": {
+          "filename": "distant-fan-60min.mp4",
+          "bytes": 1875756898,
+          "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+        },
+        "byte_identity_verified_by_sha256_and_length": true
+      }
+    ],
+    "status": "pass"
+  },
+  "production": {
+    "source_frame_rate": "30000/1001",
+    "source_frames_with_nonzero_weights_inclusive": [
+      22,
+      193
+    ],
+    "output_frame_rate": "60/1",
+    "picture_cycle_frames": 480,
+    "picture_cycle_seconds": 8,
+    "master_picture_cycles": 450,
+    "playback_fraction_of_file": 0.5349510833333333,
+    "overlap_s": 2.557305473257446,
+    "interpolation": "Forward Gaussian temporal resampling of recorded frames with camera stabilization and residual registration in the overlap.",
+    "measured_source_lags": [
+      {
+        "passages": 1,
+        "sample_start": 12,
+        "sample_end_exclusive": 186,
+        "lag": 21.29914,
+        "rmse": 3.2568
+      },
+      {
+        "passages": 2,
+        "sample_start": 12,
+        "sample_end_exclusive": 164,
+        "lag": 42.60292,
+        "rmse": 4.0614
+      },
+      {
+        "passages": 3,
+        "sample_start": 12,
+        "sample_end_exclusive": 143,
+        "lag": 63.81632,
+        "rmse": 4.5225
+      },
+      {
+        "passages": 4,
+        "sample_start": 12,
+        "sample_end_exclusive": 121,
+        "lag": 85.31156,
+        "rmse": 5.6223
+      },
+      {
+        "passages": 5,
+        "sample_start": 12,
+        "sample_end_exclusive": 100,
+        "lag": 106.51608,
+        "rmse": 6.3215
+      },
+      {
+        "passages": 6,
+        "sample_start": 12,
+        "sample_end_exclusive": 78,
+        "lag": 128.19483,
+        "rmse": 7.0309
+      },
+      {
+        "passages": 7,
+        "sample_start": 12,
+        "sample_end_exclusive": 57,
+        "lag": 149.3405,
+        "rmse": 7.5727
+      },
+      {
+        "passages": 8,
+        "sample_start": 12,
+        "sample_end_exclusive": 36,
+        "lag": 170.49583,
+        "rmse": 8.2321
+      }
+    ],
+    "audio_seed": 2026121807,
+    "audio_generation": "Unique random spectral draws, sine overlap-add, stereo side energy increasing toward higher frequencies, broad damped motor resonances. No repeated audio excerpt.",
+    "master_fade_seconds": [
+      5,
+      9
+    ],
+    "preview_fade_seconds": [
+      1.25,
+      1.75
+    ]
+  },
+  "review": {
+    "visual_samples": "Compared source and export at multiple positions during the 10–20 s interval. Examined the 15.9833 s, 16.0000 s and 16.0167 s frames. Soft edges and moving blades are visible against warm rafters. The window highlight is cropped from the edited frame.",
+    "private_diagnostic": {
+      "file": {
+        "filename": "private-blade-review-10-20s.mp4",
+        "bytes": 1865078,
+        "sha256": "731b593b52005595a7747bc9037a662111e9013a246c77eabb9fdff3c63d0b96"
+      },
+      "purpose": "Private visual inspection only. Keep outside public releases and repositories.",
+      "source": {
+        "filename": "30243431.mp4",
+        "bytes": 119413804,
+        "sha256": "e321f73f336f2f7c4e9c7b1d470562e167078d32b3ad55cbf4ce349f80df76c9"
+      },
+      "master": {
+        "filename": "distant-fan-60min.mp4",
+        "bytes": 1875756898,
+        "sha256": "2479cffa2aa1c484036e086e6438c327bc0201d10dcc97bcd986f31c0067b50a"
+      },
+      "frames": 600,
+      "seconds": 10,
+      "source_file_rate": "30000/1001",
+      "guide": "Left shows the first 300 native file frames twice each on a 60 Hz review timeline, a 0.1% speed adjustment. Right shows unchanged frame times 600–1199 from the master. The marker is frame 960. This silent review overlay is absent from both deliverables."
+    },
+    "private_diagnostic_relative_path": "visual/private-blade-review-10-20s.mp4",
+    "audio_by_ear": false,
+    "audio_review": "Decoded file and signal measurements only.",
+    "limitations": [
+      "Recorded stock provenance is based on the contributor listing and licensed download. No camera original or sensor cadence available.",
+      "The outer-blade phase estimates sampled motion. It cannot establish physical direction before recording or remove pre-existing aliasing. Near-hub phase is unreliable.",
+      "The picture is an edited eight-second cycle. The audio is continuous for one hour. The preview has independent shorter fades.",
+      "Only the master explicitly signals a 1:1 pixel aspect ratio. Both rasters are 1920 by 1080.",
+      "Signal screens cannot establish individual perception, clinical benefit or viewer safety."
+    ]
+  },
+  "software": {
+    "platform": "Linux x86_64",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pillow": "13.0.0",
+    "opencv-python-headless": "4.12.0.88",
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "reports": [
+    {
+      "filename": "footage.json",
+      "bytes": 4143,
+      "sha256": "8ffde4729cea09ea8674abe4249b15a0a4bb9f0e7f99b5c8850541bd37a4e8d2",
+      "path": "delivery/footage.json"
+    },
+    {
+      "filename": "blade-motion.json",
+      "bytes": 9425,
+      "sha256": "0aad18b201c84b58e0cd2fbc7c6e41d4bcc850f77b46ab213b9a5ebd0a8970d8",
+      "path": "delivery/blade-motion.json"
+    },
+    {
+      "filename": "gray-check.json",
+      "bytes": 3430,
+      "sha256": "5c5b31935fb40d495f8d4584e499e0b2a5822ee67a876426c9130276bed2dc01",
+      "path": "delivery/gray-check.json"
+    },
+    {
+      "filename": "master-media.json",
+      "bytes": 4122,
+      "sha256": "62aae5fa3b6061a872cddd1e6c49ce63ae0c75392a5dc095c0528f1c7cf4cfc8",
+      "path": "delivery/master-media.json"
+    },
+    {
+      "filename": "preview-media.json",
+      "bytes": 4016,
+      "sha256": "2d11346b73eddd226f1260a1fa401a5ee215c2b5db962fb32cc9bd1dfaf940fb",
+      "path": "delivery/preview-media.json"
+    },
+    {
+      "filename": "master-audio.json",
+      "bytes": 12802,
+      "sha256": "2717918bab71d33a9383b68ca096338eff561051d2a240b86e882628d1b07ab6",
+      "path": "delivery/master-audio.json"
+    },
+    {
+      "filename": "preview-audio.json",
+      "bytes": 12778,
+      "sha256": "d20702a62f4a2f546c720c04ffbb435e1050d8d9152fd414caf6863eb3718ed7",
+      "path": "delivery/preview-audio.json"
+    },
+    {
+      "filename": "master-alignment.json",
+      "bytes": 1322,
+      "sha256": "706a16a52663e5ed2329b1da04dc5276a1c2b47b3d804621769faa0c15c969f6",
+      "path": "delivery/master-alignment.json"
+    },
+    {
+      "filename": "preview-alignment.json",
+      "bytes": 1320,
+      "sha256": "f751ec709414f11315f07ae0d0410c1a370320f7575f0928934acaba71785608",
+      "path": "delivery/preview-alignment.json"
+    },
+    {
+      "filename": "rebuild-test.json",
+      "bytes": 3641,
+      "sha256": "2100c997e2c0d7f344c7eae5c475ca261e07db3bfb4bbe0f4a5b24ac6157bed1",
+      "path": "delivery/rebuild-test.json"
+    },
+    {
+      "filename": "TECHNICAL-REVIEW.md",
+      "bytes": 9625,
+      "sha256": "3ca99a57200fab5d93752d1f810db3c25628a909e5ded89a17f5c0eee9bd8ff9",
+      "path": "delivery/TECHNICAL-REVIEW.md"
+    },
+    {
+      "filename": "SOUND-NOTES.md",
+      "bytes": 3125,
+      "sha256": "dcdbba497e08d097da295901b5ba1616ebc1226deb269e097f6c7993a0a29448",
+      "path": "delivery/SOUND-NOTES.md"
+    },
+    {
+      "filename": "REBUILD.md",
+      "bytes": 4417,
+      "sha256": "ee22a2a6278bfa57be9b0a3e268d869c3378e2fd2f55c85f7fa67b435d2e4801",
+      "path": "delivery/REBUILD.md"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+name: Publish Sleep v1.3.0 (distant fan)
+'on':
+  push:
+    branches: [main]
+
+permissions: {}
+concurrency:
+  group: sleep-fan-release-v1-3-0
+  cancel-in-progress: false
+
+jobs:
+  render-and-release:
+    if: >-
+      github.event_name == 'push' &&
+      github.repository == 'tt88dn/sleep' &&
+      github.repository_id == '1500306297' &&
+      !github.event.repository.fork && github.ref == 'refs/heads/main' &&
+      github.event.head_commit.message == 'release: sleep-v1.3.0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - name: Recheck immutable release event
+        shell: bash
+        run: |
+          set -euo pipefail
+          jq -e --arg sha "$GITHUB_SHA" '
+            .repository.full_name == "tt88dn/sleep" and
+            .repository.id == 1500306297 and .repository.fork == false and
+            .ref == "refs/heads/main" and .deleted == false and
+            .after == $sha and .head_commit.id == $sha and
+            .head_commit.message == "release: sleep-v1.3.0"
+          ' "$GITHUB_EVENT_PATH" >/dev/null
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Verify source checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ $(git rev-parse HEAD) == "$GITHUB_SHA" ]]
+          git merge-base --is-ancestor 665b5fe00d0ffe1d454db580d8e545dc1faec534 HEAD
+          [[ -z $(git tag --list v1.3.0) ]]
+          [[ -s fan/README.md && ! -L fan/README.md ]]
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.16'
+      - name: Install and verify media tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
+          python3 -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+          python3 -m pip install --only-binary=:all: --no-deps --target fan/visual/vendor opencv-python-headless==4.12.0.88
+          for tool in curl jq gh ffmpeg ffprobe; do command -v "$tool"; done
+          ffmpeg -version
+          filters=$(ffmpeg -hide_banner -filters)
+          encoders=$(ffmpeg -hide_banner -encoders)
+          for filter in ebur128 loudnorm zscale; do
+            grep -Eq "^[[:space:]]*[^[:space:]]+[[:space:]]+$filter[[:space:]]+" <<< "$filters"
+          done
+          for encoder in libx264 aac flac; do
+            grep -Eq "^[[:space:]]*[^[:space:]]+[[:space:]]+$encoder[[:space:]]+" <<< "$encoders"
+          done
+      - name: Rebuild and verify the complete episode
+        shell: bash
+        run: |
+          set -euo pipefail
+          (
+            cd fan
+            sha256sum -c KIT-SHA256.txt
+            curl --fail --silent --show-error --proto '=https' --retry 3 --max-time 600 \
+              'https://videos.pexels.com/video-files/30243431/12966130_3840_2160_30fps.mp4' \
+              -o visual/30243431.mp4
+            [[ $(stat -c%s visual/30243431.mp4) == 119413804 ]]
+            echo 'e321f73f336f2f7c4e9c7b1d470562e167078d32b3ad55cbf4ce349f80df76c9  visual/30243431.mp4' | sha256sum -c -
+            env -u GH_TOKEN -u GITHUB_TOKEN python3 -B delivery/rebuild.py all
+          )
+          mkdir dist
+          asset=distant-fan-60min.mp4
+          mv "fan/delivery/$asset" "dist/$asset"
+          (( $(stat -c%s "dist/$asset") < 1992294400 ))
+          size=$(stat -c%s "dist/$asset"); hash=$(sha256sum "dist/$asset" | cut -d' ' -f1)
+          jq -n --arg commit "$GITHUB_SHA" --arg name "$asset" --arg hash "$hash" --argjson size "$size" \
+            --slurpfile media fan/delivery/master-media.json --slurpfile audio fan/delivery/master-audio.json \
+            --slurpfile align fan/delivery/master-alignment.json '
+            def binds: .file.filename == $name and .file.sha256 == $hash and .file.bytes == $size;
+            if ($media[0] | binds and .status == "pass" and .decode.decoded_frames == 216000) and
+               ($audio[0] | binds and .status == "pass" and .decoded_samples_per_channel == 172800000) and
+               ($align[0] | binds) then
+              {git_commit:$commit, file:{filename:$name,sha256:$hash,bytes:$size},
+               media:$media[0], decoded_aac:$audio[0], sample_alignment:$align[0]}
+            else error("QC did not bind to the release MP4") end
+          ' > dist/distant-fan-qc.json
+          ( cd dist && sha256sum "$asset" distant-fan-qc.json > SHA256SUMS )
+      - name: Reserve new tag, validate three draft digests and publish once
+        working-directory: dist
+        shell: bash
+        env:
+          GH_REPO: tt88dn/sleep
+          GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: '1'
+        run: |
+          set -euo pipefail
+          tag=v1.3.0
+          files=(distant-fan-60min.mp4 distant-fan-qc.json SHA256SUMS)
+          for f in "${files[@]}"; do
+            [[ -f "$f" && ! -L "$f" && -s "$f" ]]
+            (( $(stat -c%s "$f") < 1992294400 ))
+          done
+          sha256sum -c SHA256SUMS
+          api="repos/$GH_REPO"
+          [[ $(gh api "$api/git/ref/heads/main" --jq .object.sha) == "$GITHUB_SHA" ]]
+          tags=$(gh api --paginate "$api/releases?per_page=100" --jq '.[].tag_name')
+          if grep -Fqx "$tag" <<< "$tags"; then echo "Release exists" >&2; exit 1; fi
+          # POST reserves only a new ref. Never move or delete a tag.
+          gh api --method POST "$api/git/refs" -f ref="refs/tags/$tag" -f sha="$GITHUB_SHA" --silent
+          notes=$(cat <<NOTES
+          A one-hour wooden-fan soundscape with licensed, camera-recorded picture and an original continuous stereo soundtrack. No health or sleep-outcome claim.
+          
+          [Rebuild and footage credit](https://github.com/tt88dn/sleep/blob/$GITHUB_SHA/fan/README.md). Publishing rebuild scripts does not grant rights in the stock footage. This is a 1080p60 delivery, not a claim about the camera's original capture frame rate.
+          
+          Check the download with \`sha256sum -c SHA256SUMS\`.
+          NOTES
+          )
+          gh release create "$tag" --verify-tag --draft --target "$GITHUB_SHA" \
+            --title "Sleep $tag: The Distant Fan" --notes "$notes" "${files[@]}"
+          draft=$(gh api --paginate "$api/releases?per_page=100" | jq -cse --arg t "$tag" '
+            add | map(select(.tag_name == $t and .draft == true)) |
+            select(length == 1) | .[0] | select(.assets | length == 3)')
+          for f in "${files[@]}"; do
+            hash=$(sha256sum "$f" | cut -d' ' -f1)
+            size=$(stat -c%s "$f")
+            jq -e --arg n "$f" --arg h "sha256:$hash" --argjson s "$size" \
+              'any(.assets[]; .state == "uploaded" and .name == $n and .digest == $h and .size == $s)' \
+              <<< "$draft" >/dev/null
+          done
+          id=$(jq -er '.id | numbers' <<< "$draft")
+          [[ $(gh api "$api/git/ref/heads/main" --jq .object.sha) == "$GITHUB_SHA" ]]
+          [[ $(gh api "$api/git/ref/tags/$tag" --jq .object.sha) == "$GITHUB_SHA" ]]
+          gh api --method PATCH "$api/releases/$id" -F draft=false --jq .html_url
